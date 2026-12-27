@@ -1,0 +1,70 @@
+{
+ "texte": "[proud] Yayaké est l’hymne du trône… Et mon voyage… ne fait que commencer.",
+ "mots": [
+  {
+   "mot": "[proud]",
+   "debut": 0,
+   "fin": 0.06
+  },
+  {
+   "mot": "Yayaké",
+   "debut": 0.08,
+   "fin": 0.64
+  },
+  {
+   "mot": "est",
+   "debut": 0.76,
+   "fin": 0.88
+  },
+  {
+   "mot": "l’hymne",
+   "debut": 0.907,
+   "fin": 1.2
+  },
+  {
+   "mot": "du",
+   "debut": 1.28,
+   "fin": 1.36
+  },
+  {
+   "mot": "trône…",
+   "debut": 1.44,
+   "fin": 2.293
+  },
+  {
+   "mot": "Et",
+   "debut": 2.347,
+   "fin": 2.4
+  },
+  {
+   "mot": "mon",
+   "debut": 2.48,
+   "fin": 2.56
+  },
+  {
+   "mot": "voyage…",
+   "debut": 2.72,
+   "fin": 3.493
+  },
+  {
+   "mot": "ne",
+   "debut": 3.547,
+   "fin": 3.6
+  },
+  {
+   "mot": "fait",
+   "debut": 3.68,
+   "fin": 3.84
+  },
+  {
+   "mot": "que",
+   "debut": 3.92,
+   "fin": 4
+  },
+  {
+   "mot": "commencer.",
+   "debut": 4.08,
+   "fin": 4.8
+  }
+ ]
+}

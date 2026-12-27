@@ -1,0 +1,6 @@
+# Préparation du portrait
+
+Outil : image_gen intégré. Mode édition, transparent_background: true.
+Référence : WhatsApp Image 2026-12-23 at 08.50.07.jpeg, fournie par le client.
+
+Use case: background-extraction. Input 1 is the edit target, a user-provided advertising poster. Extract ONLY the photographic subject from its left side: the Black woman with long blonde braids, black glasses, black pinstripe business suit, her surprised expression, holding a red telephone handset, its red coiled cable and red telephone base, the silver briefcase and folders on the table. Preserve her identity, expression, clothing, pose, red phone and recognizable photographic composition. Reconstruct neatly any edges previously meeting graphic text. Remove ALL text, all logo branding, all purple rectangles, all social media interface icons, counters and the original beige backdrop. The output is a clean high-resolution photographic cutout on genuine transparent RGBA background. Keep the entire head, hands, torso, telephone and briefcase visible. No added words, no lettering, no watermarks, no brand marks. Do not recreate the advertising poster; this is only its isolated photographic asset. Portrait composition, generous clearance around hair, highest available resolution.

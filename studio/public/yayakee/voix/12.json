@@ -1,0 +1,105 @@
+{
+ "texte": "[moved] Elles chantent en chœur. Leurs voix semblent venir de très loin… pleines de douceur, de force, et de nostalgie.",
+ "mots": [
+  {
+   "mot": "[moved]",
+   "debut": 0,
+   "fin": 0.048
+  },
+  {
+   "mot": "Elles",
+   "debut": 0.064,
+   "fin": 0.16
+  },
+  {
+   "mot": "chantent",
+   "debut": 0.24,
+   "fin": 0.48
+  },
+  {
+   "mot": "en",
+   "debut": 0.56,
+   "fin": 0.64
+  },
+  {
+   "mot": "chœur.",
+   "debut": 0.68,
+   "fin": 1.52
+  },
+  {
+   "mot": "Leurs",
+   "debut": 1.6,
+   "fin": 1.76
+  },
+  {
+   "mot": "voix",
+   "debut": 1.84,
+   "fin": 2.08
+  },
+  {
+   "mot": "semblent",
+   "debut": 2.2,
+   "fin": 2.4
+  },
+  {
+   "mot": "venir",
+   "debut": 2.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "de",
+   "debut": 2.84,
+   "fin": 2.96
+  },
+  {
+   "mot": "très",
+   "debut": 3.04,
+   "fin": 3.2
+  },
+  {
+   "mot": "loin…",
+   "debut": 3.28,
+   "fin": 4.08
+  },
+  {
+   "mot": "pleines",
+   "debut": 4.16,
+   "fin": 4.32
+  },
+  {
+   "mot": "de",
+   "debut": 4.4,
+   "fin": 4.48
+  },
+  {
+   "mot": "douceur,",
+   "debut": 4.56,
+   "fin": 5.28
+  },
+  {
+   "mot": "de",
+   "debut": 5.36,
+   "fin": 5.44
+  },
+  {
+   "mot": "force,",
+   "debut": 5.52,
+   "fin": 6.107
+  },
+  {
+   "mot": "et",
+   "debut": 6.133,
+   "fin": 6.16
+  },
+  {
+   "mot": "de",
+   "debut": 6.24,
+   "fin": 6.32
+  },
+  {
+   "mot": "nostalgie.",
+   "debut": 6.44,
+   "fin": 7.6
+  }
+ ]
+}

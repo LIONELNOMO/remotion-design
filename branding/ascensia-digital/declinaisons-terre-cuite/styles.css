@@ -1,0 +1,116 @@
+@font-face{font-family:Outfit;src:url("assets/Outfit-Bold.ttf");font-weight:700;font-display:block}
+@font-face{font-family:Outfit;src:url("assets/Outfit-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:Work;src:url("assets/WorkSans-Regular.ttf");font-weight:400;font-display:block}
+@font-face{font-family:Work;src:url("assets/WorkSans-Bold.ttf");font-weight:700;font-display:block}
+:root{
+  --cacao:#38251F;
+  --terre:#C75C3C;
+  --ivoire:#F7EEE6;
+  --peche:#F29A79;
+  --argile:#EAC8B7;
+  --terre-foncee:#A64129;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Work,Arial,sans-serif;color:var(--cacao);background:var(--ivoire)}
+h1,h2,p{margin:0}
+em{font-style:normal}
+.symbols{position:absolute;width:0;height:0;overflow:hidden}
+.sheet{position:relative;display:none;overflow:hidden;isolation:isolate;background:var(--ivoire)}
+body[data-format="portrait"] .portrait,
+body[data-format="square"] .square,
+body[data-format="card"] .card:not(.contact-card),
+body[data-format="contact"] .contact-card{display:block}
+.portrait{width:1080px;height:1440px}
+.square{width:1080px;height:1080px;background:var(--cacao);color:var(--ivoire)}
+.card{width:1080px;height:600px}
+.portrait-art,.square-art,.card-art{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.icon{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.portrait-logo{position:absolute;z-index:2;right:36px;top:44px;width:312px;height:auto}
+.portrait-hero{position:absolute;z-index:2;left:62px;top:165px;color:var(--ivoire)}
+.portrait-hero h1{font:700 68px/1.02 Outfit,Arial,sans-serif;letter-spacing:-2.2px}
+.portrait-hero h1 em,.square-copy h1 em{color:var(--peche)}
+.portrait-hero p{margin-top:30px;font-size:27px;line-height:1.35}
+.portrait-photo{
+  position:absolute;z-index:1;left:570px;top:222px;width:510px;height:731px;
+  clip-path:polygon(35% 0,100% 0,100% 100%,27% 100%,0 73%,0 36%);
+}
+.portrait-photo img{position:absolute;right:0;bottom:0;width:480px;height:auto}
+.services{position:absolute;z-index:2}
+.service{display:flex;align-items:flex-start}
+.service h2{font:700 30px/1.13 Outfit,Arial,sans-serif;letter-spacing:-.45px}
+.service p{font-size:25px;line-height:1.25;margin-top:6px}
+.service-icon{display:grid;place-items:center;flex:none}
+.portrait-services{left:62px;top:688px;width:496px}
+.portrait-services .service{gap:20px;height:131px}
+.portrait-services .service-icon{
+  width:50px;height:50px;border-radius:13px;
+  background:var(--terre);color:var(--cacao);font-size:27px
+}
+.portrait-trial{
+  position:absolute;z-index:2;left:686px;top:1002px;width:340px;height:224px;
+  padding:23px 28px;background:var(--terre-foncee);color:var(--ivoire);
+  border-radius:0 32px 0 32px
+}
+.portrait-trial .icon{font-size:30px;margin-bottom:9px;color:#FFD3C0}
+.portrait-trial strong{display:block;font:700 34px/1.05 Outfit,Arial,sans-serif;letter-spacing:-.5px}
+.portrait-trial p{font-size:22px;line-height:1.25;margin-top:9px}
+.contacts{display:grid;grid-template-columns:420px 1fr;align-content:center;column-gap:32px;row-gap:13px}
+.contact{display:flex;align-items:center;gap:13px;white-space:nowrap}
+.contact .icon{font-size:24px}
+.portrait-footer{
+  position:absolute;z-index:2;left:62px;right:45px;top:1267px;height:173px;
+  color:var(--ivoire);font-size:23px
+}
+.portrait-footer .contact .icon{color:var(--peche)}
+.portrait-footer .contact:first-child{font:700 28px/1.15 Outfit,Arial,sans-serif}
+.square-logo{
+  position:absolute;z-index:3;left:56px;top:44px;width:343px;height:121px;
+  display:flex;align-items:center;justify-content:center;padding:17px 23px;
+  background:var(--ivoire);border-radius:0 0 24px 0
+}
+.square-logo img{width:100%;height:auto}
+.square-trial{
+  position:absolute;z-index:3;right:54px;top:54px;width:285px;height:107px;
+  background:var(--argile);color:var(--cacao);padding:16px 24px;
+  border-radius:22px 0 22px 0
+}
+.square-trial span{display:block;font-size:22px;line-height:1.15}
+.square-trial strong{display:block;font:700 32px/1.15 Outfit,Arial,sans-serif;margin-top:3px}
+.square-photo{position:absolute;z-index:1;right:0;bottom:120px;width:590px}
+.square-photo img{display:block;width:100%;height:auto}
+.square-copy{position:absolute;z-index:2;left:60px;top:214px}
+.square-copy h1{font:700 72px/1.02 Outfit,Arial,sans-serif;letter-spacing:-2.7px}
+.square-copy p{font-size:26px;line-height:1.3;margin-top:25px}
+.square-services{left:60px;top:465px;width:423px}
+.square-services .service{gap:17px;height:118px}
+.square-services .service-icon{font-size:29px;color:var(--peche);padding-top:1px}
+.square-services .service h2{font-size:29px;color:var(--ivoire)}
+.square-services .service p{font-size:23px;line-height:1.23;color:var(--ivoire);margin-top:5px}
+.square-footer{
+  position:absolute;z-index:2;left:60px;right:52px;bottom:0;height:120px;
+  color:var(--cacao);grid-template-columns:1.15fr 1fr;
+  font-size:22px;row-gap:6px
+}
+.square-footer .contact .icon{font-size:23px;color:var(--terre-foncee)}
+.square-footer .contact:first-child{font:700 27px/1.1 Outfit,Arial,sans-serif}
+.card-content{
+  position:absolute;z-index:2;left:450px;right:40px;top:145px;
+  display:flex;flex-direction:column;align-items:center;text-align:center
+}
+.card-logo{width:535px;height:auto;display:block}
+.card-content h1{font:400 37px/1.15 Outfit,Arial,sans-serif;letter-spacing:-.8px;margin-top:34px}
+.card-rule{width:80px;height:5px;background:var(--terre);margin:22px 0 20px}
+.card-content p{font-size:29px;line-height:1.3}
+.card-content strong{font:700 29px/1.2 Outfit,Arial,sans-serif;margin-top:22px}
+.contact-card-content{
+  position:absolute;z-index:2;left:480px;right:40px;top:65px;
+  display:flex;flex-direction:column;align-items:flex-start
+}
+.contact-card-content>img{width:420px;height:auto}
+.contact-card-rule{width:72px;height:5px;background:var(--terre);margin:22px 0}
+.card-details{display:grid;gap:15px}
+.card-detail{display:flex;align-items:center;gap:13px;font-size:25px;line-height:1.15;white-space:nowrap}
+.card-detail .icon{font-size:25px;color:var(--terre-foncee)}
+.card-detail:first-child{font:700 34px/1.15 Outfit,Arial,sans-serif}
+.card-detail:first-child .icon{font-size:28px}

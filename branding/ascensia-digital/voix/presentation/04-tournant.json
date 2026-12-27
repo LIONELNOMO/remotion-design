@@ -1,0 +1,30 @@
+{
+ "texte": "On est là pour ça.",
+ "mots": [
+  {
+   "mot": "On",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "est",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "là",
+   "debut": 0.32,
+   "fin": 0.4
+  },
+  {
+   "mot": "pour",
+   "debut": 0.52,
+   "fin": 0.64
+  },
+  {
+   "mot": "ça.",
+   "debut": 0.96,
+   "fin": 1.36
+  }
+ ]
+}

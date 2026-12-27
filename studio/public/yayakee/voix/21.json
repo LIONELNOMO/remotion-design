@@ -1,0 +1,100 @@
+{
+ "texte": "[in awe] J’ai l’impression d’assister à une intronisation… une consécration… une initiation. Mais je n’en connais pas le sens.",
+ "mots": [
+  {
+   "mot": "[in",
+   "debut": 0,
+   "fin": 0.016
+  },
+  {
+   "mot": "awe]",
+   "debut": 0.032,
+   "fin": 0.064
+  },
+  {
+   "mot": "J’ai",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "l’impression",
+   "debut": 0.24,
+   "fin": 0.72
+  },
+  {
+   "mot": "d’assister",
+   "debut": 0.747,
+   "fin": 1.2
+  },
+  {
+   "mot": "à",
+   "debut": 1.28,
+   "fin": 1.333
+  },
+  {
+   "mot": "une",
+   "debut": 1.387,
+   "fin": 1.44
+  },
+  {
+   "mot": "intronisation…",
+   "debut": 1.52,
+   "fin": 2.92
+  },
+  {
+   "mot": "une",
+   "debut": 2.96,
+   "fin": 3.12
+  },
+  {
+   "mot": "consécration…",
+   "debut": 3.2,
+   "fin": 4.453
+  },
+  {
+   "mot": "une",
+   "debut": 4.507,
+   "fin": 4.56
+  },
+  {
+   "mot": "initiation.",
+   "debut": 4.64,
+   "fin": 6.04
+  },
+  {
+   "mot": "Mais",
+   "debut": 6.08,
+   "fin": 6.16
+  },
+  {
+   "mot": "je",
+   "debut": 6.2,
+   "fin": 6.24
+  },
+  {
+   "mot": "n’en",
+   "debut": 6.293,
+   "fin": 6.4
+  },
+  {
+   "mot": "connais",
+   "debut": 6.48,
+   "fin": 6.72
+  },
+  {
+   "mot": "pas",
+   "debut": 6.76,
+   "fin": 6.8
+  },
+  {
+   "mot": "le",
+   "debut": 6.88,
+   "fin": 6.96
+  },
+  {
+   "mot": "sens.",
+   "debut": 7,
+   "fin": 8
+  }
+ ]
+}

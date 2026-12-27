@@ -1,0 +1,95 @@
+{
+ "texte": "[moved] Je chante, puis j’enregistre cette mélodie, en langue maka… telle qu’elle m’a été donnée, dans mon sommeil.",
+ "mots": [
+  {
+   "mot": "[moved]",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "Je",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "chante,",
+   "debut": 0.32,
+   "fin": 1.04
+  },
+  {
+   "mot": "puis",
+   "debut": 1.08,
+   "fin": 1.2
+  },
+  {
+   "mot": "j’enregistre",
+   "debut": 1.24,
+   "fin": 1.92
+  },
+  {
+   "mot": "cette",
+   "debut": 1.973,
+   "fin": 2.08
+  },
+  {
+   "mot": "mélodie,",
+   "debut": 2.16,
+   "fin": 2.88
+  },
+  {
+   "mot": "en",
+   "debut": 2.96,
+   "fin": 3.04
+  },
+  {
+   "mot": "langue",
+   "debut": 3.12,
+   "fin": 3.28
+  },
+  {
+   "mot": "maka…",
+   "debut": 3.32,
+   "fin": 4.24
+  },
+  {
+   "mot": "telle",
+   "debut": 4.293,
+   "fin": 4.4
+  },
+  {
+   "mot": "qu’elle",
+   "debut": 4.44,
+   "fin": 4.56
+  },
+  {
+   "mot": "m’a",
+   "debut": 4.64,
+   "fin": 4.72
+  },
+  {
+   "mot": "été",
+   "debut": 4.84,
+   "fin": 4.96
+  },
+  {
+   "mot": "donnée,",
+   "debut": 5.04,
+   "fin": 5.6
+  },
+  {
+   "mot": "dans",
+   "debut": 5.64,
+   "fin": 5.76
+  },
+  {
+   "mot": "mon",
+   "debut": 5.84,
+   "fin": 5.92
+  },
+  {
+   "mot": "sommeil.",
+   "debut": 6,
+   "fin": 7.2
+  }
+ ]
+}

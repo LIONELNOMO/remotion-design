@@ -1,0 +1,85 @@
+{
+ "texte": "[nostalgic] Je repense à mon arrière-grand-père, roi des Maka Mbouanze… et aux paroles qu’il m’avait confiées.",
+ "mots": [
+  {
+   "mot": "[nostalgic]",
+   "debut": 0,
+   "fin": 0.067
+  },
+  {
+   "mot": "Je",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "repense",
+   "debut": 0.24,
+   "fin": 0.64
+  },
+  {
+   "mot": "à",
+   "debut": 0.68,
+   "fin": 0.72
+  },
+  {
+   "mot": "mon",
+   "debut": 0.8,
+   "fin": 0.88
+  },
+  {
+   "mot": "arrière-grand-père,",
+   "debut": 1.04,
+   "fin": 2.16
+  },
+  {
+   "mot": "roi",
+   "debut": 2.24,
+   "fin": 2.48
+  },
+  {
+   "mot": "des",
+   "debut": 2.56,
+   "fin": 2.64
+  },
+  {
+   "mot": "Maka",
+   "debut": 2.68,
+   "fin": 2.96
+  },
+  {
+   "mot": "Mbouanze…",
+   "debut": 3.04,
+   "fin": 4.16
+  },
+  {
+   "mot": "et",
+   "debut": 4.2,
+   "fin": 4.24
+  },
+  {
+   "mot": "aux",
+   "debut": 4.32,
+   "fin": 4.4
+  },
+  {
+   "mot": "paroles",
+   "debut": 4.52,
+   "fin": 4.8
+  },
+  {
+   "mot": "qu’il",
+   "debut": 4.84,
+   "fin": 4.96
+  },
+  {
+   "mot": "m’avait",
+   "debut": 5,
+   "fin": 5.28
+  },
+  {
+   "mot": "confiées.",
+   "debut": 5.4,
+   "fin": 6
+  }
+ ]
+}

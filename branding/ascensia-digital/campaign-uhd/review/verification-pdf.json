@@ -1,0 +1,42 @@
+[
+  {
+    "name": "flyer-01-geometrique",
+    "size_mm": [
+      180,
+      240
+    ],
+    "text_extractable": true
+  },
+  {
+    "name": "flyer-02-accompagnement",
+    "size_mm": [
+      210,
+      210
+    ],
+    "text_extractable": true
+  },
+  {
+    "name": "flyer-03-solutions",
+    "size_mm": [
+      210,
+      210
+    ],
+    "text_extractable": true
+  },
+  {
+    "name": "carte-visite-recto",
+    "size_mm": [
+      90,
+      55
+    ],
+    "text_extractable": true
+  },
+  {
+    "name": "carte-visite-verso",
+    "size_mm": [
+      90,
+      55
+    ],
+    "text_extractable": true
+  }
+]

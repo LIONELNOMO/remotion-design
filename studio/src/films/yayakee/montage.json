@@ -1,0 +1,1050 @@
+{
+ "fps": 24,
+ "duree": 361.0,
+ "chanson": 238.6,
+ "plans": [
+  {
+   "id": "01",
+   "debut": 0,
+   "fin": 16,
+   "fondu": 0
+  },
+  {
+   "id": "02a",
+   "debut": 16,
+   "fin": 19,
+   "fondu": 0
+  },
+  {
+   "id": "02b",
+   "debut": 19,
+   "fin": 25.2,
+   "fondu": 0
+  },
+  {
+   "id": "03",
+   "debut": 25.2,
+   "fin": 33.2,
+   "fondu": 0
+  },
+  {
+   "id": "04",
+   "debut": 32.8,
+   "fin": 42.8,
+   "fondu": 0.5
+  },
+  {
+   "id": "05a",
+   "debut": 42.8,
+   "fin": 48.15,
+   "fondu": 0
+  },
+  {
+   "id": "05b",
+   "debut": 48.15,
+   "fin": 51.9,
+   "fondu": 0
+  },
+  {
+   "id": "06",
+   "debut": 51.9,
+   "fin": 61.3,
+   "fondu": 0
+  },
+  {
+   "id": "07",
+   "debut": 61.3,
+   "fin": 80.7,
+   "fondu": 0
+  },
+  {
+   "id": "09",
+   "debut": 79.9,
+   "fin": 90.4,
+   "fondu": 0.8
+  },
+  {
+   "id": "10",
+   "debut": 89.7,
+   "fin": 98.3,
+   "fondu": 0.7
+  },
+  {
+   "id": "11a",
+   "debut": 98.3,
+   "fin": 101.75,
+   "fondu": 0
+  },
+  {
+   "id": "11b",
+   "debut": 101.75,
+   "fin": 103.95,
+   "fondu": 0
+  },
+  {
+   "id": "11c",
+   "debut": 103.95,
+   "fin": 106.1,
+   "fondu": 0
+  },
+  {
+   "id": "12",
+   "debut": 106.1,
+   "fin": 118.4,
+   "fondu": 0
+  },
+  {
+   "id": "13",
+   "debut": 117.9,
+   "fin": 126.6,
+   "fondu": 0.5
+  },
+  {
+   "id": "14",
+   "debut": 126.6,
+   "fin": 136.8,
+   "fondu": 0
+  },
+  {
+   "id": "15",
+   "debut": 136.3,
+   "fin": 146.4,
+   "fondu": 0.5
+  },
+  {
+   "id": "16",
+   "debut": 145.9,
+   "fin": 155.5,
+   "fondu": 0.5
+  },
+  {
+   "id": "17",
+   "debut": 154.9,
+   "fin": 163.8,
+   "fondu": 0.6
+  },
+  {
+   "id": "18",
+   "debut": 163.8,
+   "fin": 173.7,
+   "fondu": 0
+  },
+  {
+   "id": "19",
+   "debut": 173.1,
+   "fin": 182.2,
+   "fondu": 0.6
+  },
+  {
+   "id": "20",
+   "debut": 181.7,
+   "fin": 189.7,
+   "fondu": 0.5
+  },
+  {
+   "id": "21a",
+   "debut": 189.7,
+   "fin": 192.75,
+   "fondu": 0
+  },
+  {
+   "id": "21b",
+   "debut": 192.75,
+   "fin": 194.3,
+   "fondu": 0
+  },
+  {
+   "id": "21c",
+   "debut": 194.3,
+   "fin": 195.75,
+   "fondu": 0
+  },
+  {
+   "id": "21d",
+   "debut": 195.75,
+   "fin": 198.9,
+   "fondu": 0
+  },
+  {
+   "id": "22",
+   "debut": 198.4,
+   "fin": 207.7,
+   "fondu": 0.5
+  },
+  {
+   "id": "23",
+   "debut": 206.9,
+   "fin": 214.8,
+   "fondu": 0.8
+  },
+  {
+   "id": "24",
+   "debut": 214.0,
+   "fin": 221.6,
+   "fondu": 0.8
+  },
+  {
+   "id": "25a",
+   "debut": 221.6,
+   "fin": 223.4,
+   "fondu": 0
+  },
+  {
+   "id": "25b",
+   "debut": 223.4,
+   "fin": 224.95,
+   "fondu": 0
+  },
+  {
+   "id": "25c",
+   "debut": 224.95,
+   "fin": 229.5,
+   "fondu": 0
+  },
+  {
+   "id": "26",
+   "debut": 228.7,
+   "fin": 238.5,
+   "fondu": 0.8
+  },
+  {
+   "id": "f1",
+   "debut": 238.6,
+   "fin": 239.1,
+   "fondu": 0
+  },
+  {
+   "id": "f2",
+   "debut": 239.1,
+   "fin": 239.6,
+   "fondu": 0
+  },
+  {
+   "id": "f3",
+   "debut": 239.6,
+   "fin": 240.03,
+   "fondu": 0
+  },
+  {
+   "id": "f4",
+   "debut": 240.03,
+   "fin": 240.52,
+   "fondu": 0
+  },
+  {
+   "id": "f5",
+   "debut": 240.52,
+   "fin": 240.84,
+   "fondu": 0
+  },
+  {
+   "id": "27a",
+   "debut": 241.05,
+   "fin": 246.95,
+   "fondu": 0
+  },
+  {
+   "id": "27b",
+   "debut": 246.95,
+   "fin": 249.0,
+   "fondu": 0
+  },
+  {
+   "id": "27c",
+   "debut": 249.0,
+   "fin": 253.6,
+   "fondu": 0
+  },
+  {
+   "id": "28",
+   "debut": 253.6,
+   "fin": 259.9,
+   "fondu": 0
+  },
+  {
+   "id": "29",
+   "debut": 259.9,
+   "fin": 269.2,
+   "fondu": 0
+  },
+  {
+   "id": "30",
+   "debut": 269.2,
+   "fin": 277.0,
+   "fondu": 0
+  },
+  {
+   "id": "31",
+   "debut": 277.0,
+   "fin": 285.1,
+   "fondu": 0
+  },
+  {
+   "id": "32",
+   "debut": 284.6,
+   "fin": 293.6,
+   "fondu": 0.5
+  },
+  {
+   "id": "33",
+   "debut": 293.6,
+   "fin": 300.4,
+   "fondu": 0
+  },
+  {
+   "id": "33b",
+   "debut": 300.4,
+   "fin": 303.6,
+   "fondu": 0
+  },
+  {
+   "id": "34",
+   "debut": 303.6,
+   "fin": 315.2,
+   "fondu": 0
+  },
+  {
+   "id": "34b",
+   "debut": 315.2,
+   "fin": 318.4,
+   "fondu": 0
+  },
+  {
+   "id": "34c",
+   "debut": 318.4,
+   "fin": 321.8,
+   "fondu": 0
+  },
+  {
+   "id": "35",
+   "debut": 321.5,
+   "fin": 331.4,
+   "fondu": 0.3
+  },
+  {
+   "id": "36a",
+   "debut": 331.0,
+   "fin": 337.4,
+   "fondu": 0.4
+  },
+  {
+   "id": "36b",
+   "debut": 336.9,
+   "fin": 346.6,
+   "fondu": 0.5
+  },
+  {
+   "id": "fin",
+   "debut": 346.6,
+   "fin": 361.0,
+   "fondu": 0
+  }
+ ],
+ "voix": [
+  {
+   "id": "01",
+   "debut": 2.6,
+   "duree": 8.09,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "02",
+   "debut": 16.9,
+   "duree": 7.61,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "03",
+   "debut": 25.9,
+   "duree": 6.89,
+   "qui": "mouda",
+   "a": 0
+  },
+  {
+   "id": "04",
+   "debut": 33.9,
+   "duree": 8.25,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "05",
+   "debut": 43.9,
+   "duree": 7.37,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "06",
+   "debut": 52.6,
+   "duree": 7.93,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "07",
+   "debut": 63.2,
+   "duree": 7.21,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "08",
+   "debut": 71.6,
+   "duree": 7.69,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "09",
+   "debut": 81.0,
+   "duree": 8.81,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "10",
+   "debut": 91.1,
+   "duree": 6.57,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "11",
+   "debut": 98.6,
+   "duree": 7.45,
+   "qui": "mouda",
+   "a": 0
+  },
+  {
+   "id": "12",
+   "debut": 106.7,
+   "duree": 7.85,
+   "qui": "mouda",
+   "a": 0.064
+  },
+  {
+   "id": "13",
+   "debut": 118.8,
+   "duree": 6.41,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "14",
+   "debut": 128.4,
+   "duree": 5.93,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "15",
+   "debut": 137.2,
+   "duree": 8.81,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "16",
+   "debut": 147.0,
+   "duree": 7.85,
+   "qui": "mouda",
+   "a": 0.24
+  },
+  {
+   "id": "17",
+   "debut": 155.9,
+   "duree": 7.77,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "18",
+   "debut": 164.4,
+   "duree": 6.65,
+   "qui": "mouda",
+   "a": 0.192
+  },
+  {
+   "id": "19",
+   "debut": 174.1,
+   "duree": 7.53,
+   "qui": "mouda",
+   "a": 0.2
+  },
+  {
+   "id": "20",
+   "debut": 182.6,
+   "duree": 6.49,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "21",
+   "debut": 190.2,
+   "duree": 8.25,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "22",
+   "debut": 199.3,
+   "duree": 5.85,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "23",
+   "debut": 207.9,
+   "duree": 6.25,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "24",
+   "debut": 215.0,
+   "duree": 5.93,
+   "qui": "roi",
+   "a": 0.08
+  },
+  {
+   "id": "25",
+   "debut": 222.0,
+   "duree": 5.37,
+   "qui": "mouda",
+   "a": 0.133
+  },
+  {
+   "id": "26",
+   "debut": 229.9,
+   "duree": 7.29,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "27",
+   "debut": 245.3,
+   "duree": 7.69,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "28",
+   "debut": 254.2,
+   "duree": 5.21,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "29",
+   "debut": 260.7,
+   "duree": 8.01,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "30",
+   "debut": 269.8,
+   "duree": 6.81,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "31",
+   "debut": 277.9,
+   "duree": 6.81,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "32",
+   "debut": 286.9,
+   "duree": 6.49,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "33",
+   "debut": 294.2,
+   "duree": 6.09,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "34",
+   "debut": 304.3,
+   "duree": 7.45,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "35",
+   "debut": 322.4,
+   "duree": 7.85,
+   "qui": "mouda",
+   "a": 0.16
+  },
+  {
+   "id": "36a",
+   "debut": 333.2,
+   "duree": 3.21,
+   "qui": "mouda",
+   "a": 0.08
+  },
+  {
+   "id": "36b",
+   "debut": 339.0,
+   "duree": 5.05,
+   "qui": "mouda",
+   "a": 0.08
+  }
+ ],
+ "sousTitres": [
+  {
+   "debut": 2.71,
+   "fin": 7.3,
+   "texte": "« YAYAKEE »… Un appel, un hymne, un cri.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 7.67,
+   "fin": 10.74,
+   "texte": "Est-ce celui des ancêtres ? Celui du Saint-Esprit ?",
+   "qui": "mouda"
+  },
+  {
+   "debut": 16.93,
+   "fin": 19.0,
+   "texte": "Il est deux heures du matin.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 19.09,
+   "fin": 24.56,
+   "texte": "Dans mon lit parisien, je dors encore, sans savoir où cette nuit va me conduire.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 25.85,
+   "fin": 28.330000000000002,
+   "texte": "Mon téléphone est là, près de mon lit.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 28.37,
+   "fin": 32.84,
+   "texte": "Je ne sais pas encore qu’il devra conserver un message venu de si loin.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 34.01,
+   "fin": 36.49,
+   "texte": "Une mélodie mélancolique m’enveloppe.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 36.53,
+   "fin": 42.2,
+   "texte": "Elle ressemble aux berceuses que nos Ya’aaa, nos ancêtres femmes, chantaient en chœur.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 43.93,
+   "fin": 49.56,
+   "texte": "Je me retrouve assise dans une pièce blanche, d’à peine un mètre carré, hermétiquement fermée.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 49.85,
+   "fin": 51.32,
+   "texte": "Tout paraît réel.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 52.63,
+   "fin": 55.43,
+   "texte": "De mes yeux, je ne vois rien au-dehors.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 55.47,
+   "fin": 60.58,
+   "texte": "Mon corps reste prisonnier de cet espace, mais je sens qu’une autre vision s’ouvre.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 63.23,
+   "fin": 66.39,
+   "texte": "Mon esprit semble s’élever comme un drone.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 66.43,
+   "fin": 70.46,
+   "texte": "Il quitte cette pièce et regarde la forêt d’en haut.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 71.71,
+   "fin": 75.66999999999999,
+   "texte": "Là-dessous, le petit bunker blanc paraît minuscule.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 75.71,
+   "fin": 79.34,
+   "texte": "Autour de lui s’étend une forêt démesurée.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 81.03,
+   "fin": 86.19,
+   "texte": "Tout est gigantesque : les arbres, les racines, les herbes.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 86.23,
+   "fin": 89.86,
+   "texte": "Je traverse un monde ancien, que je ne connais pas.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 91.13,
+   "fin": 94.44999999999999,
+   "texte": "À travers les arbres, je distingue des femmes",
+   "qui": "mouda"
+  },
+  {
+   "debut": 94.49,
+   "fin": 97.72,
+   "texte": "qui avancent lentement, toutes dans la même direction.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 98.55,
+   "fin": 101.71,
+   "texte": "Elles portent des kaba marron pointillés de noir,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 101.75,
+   "fin": 106.1,
+   "texte": "des ceintures de tissu autour des hanches et des foulards sur la tête.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 106.714,
+   "fin": 110.77,
+   "texte": "Elles chantent en chœur. Leurs voix semblent venir de très loin,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 110.81,
+   "fin": 114.6,
+   "texte": "pleines de douceur, de force et de nostalgie.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 118.83,
+   "fin": 122.22999999999999,
+   "texte": "Ces femmes avancent vers une destination que je ne distingue pas.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 122.27,
+   "fin": 125.26,
+   "texte": "Elles adorent certainement… mais quoi ?",
+   "qui": "mouda"
+  },
+  {
+   "debut": 128.43,
+   "fin": 131.31,
+   "texte": "Ici, les dimensions n’ont plus de sens.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 131.35,
+   "fin": 134.38,
+   "texte": "Une simple mouche est aussi grande qu’un éléphant.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 137.23,
+   "fin": 141.937,
+   "texte": "Les arbres, les herbes et les animaux semblent eux aussi habités.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 141.977,
+   "fin": 146.06,
+   "texte": "La forêt entière paraît vivante et consciente.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 147.19,
+   "fin": 150.47,
+   "texte": "Certaines présences ont des formes indescriptibles.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 150.51,
+   "fin": 154.9,
+   "texte": "D’autres se confondent peut-être avec les arbres et les animaux.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 156.01,
+   "fin": 159.517,
+   "texte": "Je découvre des êtres occupés à leurs tâches.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 159.557,
+   "fin": 163.72,
+   "texte": "Un marché spirituel semble exister sous ces grands arbres.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 164.542,
+   "fin": 168.23000000000002,
+   "texte": "Les ancêtres sont là, vaquant à leurs occupations.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 168.27,
+   "fin": 171.1,
+   "texte": "Les morts ne seraient-ils donc pas morts ?",
+   "qui": "mouda"
+  },
+  {
+   "debut": 174.25,
+   "fin": 179.583,
+   "texte": "Dans cette vision, ils nous voient, nous guident, nous protègent peut-être.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 179.623,
+   "fin": 181.68,
+   "texte": "Ils semblent connaître notre chemin.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 182.63,
+   "fin": 184.55,
+   "texte": "La procession s’arrête.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 184.59,
+   "fin": 189.14,
+   "texte": "Autour de moi, les femmes se rassemblent avec une gravité nouvelle.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 190.23,
+   "fin": 196.19,
+   "texte": "J’ai l’impression d’assister à une intronisation, une consécration, une initiation.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 196.23,
+   "fin": 198.5,
+   "texte": "Mais je n’en connais pas le sens.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 199.33,
+   "fin": 202.89000000000001,
+   "texte": "Les Aya’a laissent un espace libre au centre.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 202.93,
+   "fin": 205.2,
+   "texte": "Serait-ce un appel qui m’est adressé ?",
+   "qui": "mouda"
+  },
+  {
+   "debut": 207.93,
+   "fin": 212.01000000000002,
+   "texte": "Je repense à mon arrière-grand-père, roi des Maka Mbouanz,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 212.05,
+   "fin": 214.2,
+   "texte": "et aux paroles qu’il m’avait confiées.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 215.03,
+   "fin": 217.79000000000002,
+   "texte": "« Les profondeurs de l’Est du Cameroun",
+   "qui": "roi"
+  },
+  {
+   "debut": 217.83,
+   "fin": 220.98,
+   "texte": "sont le socle du pouvoir du Cameroun. »",
+   "qui": "roi"
+  },
+  {
+   "debut": 222.083,
+   "fin": 224.87,
+   "texte": "Que veulent-ils me dire ? Quels secrets, quelles clés",
+   "qui": "mouda"
+  },
+  {
+   "debut": 224.91,
+   "fin": 227.42,
+   "texte": "cherchent-ils à transmettre au monde des vivants ?",
+   "qui": "mouda"
+  },
+  {
+   "debut": 230.01,
+   "fin": 235.41,
+   "texte": "La mélodie s’éloigne. Pourtant, elle reste inscrite au plus profond de moi,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 235.45,
+   "fin": 237.24,
+   "texte": "comme si je devais la retenir.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 245.33,
+   "fin": 248.81,
+   "texte": "Je me réveille brutalement. Il est quatre heures du matin.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 248.85,
+   "fin": 253.04,
+   "texte": "Je me sens épuisée, comme après un long voyage.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 254.23,
+   "fin": 256.66999999999996,
+   "texte": "Je suis revenue dans mon lit parisien,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 256.71,
+   "fin": 259.46,
+   "texte": "mais je sens des présences autour de moi.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 260.81,
+   "fin": 263.45,
+   "texte": "J’entends des voix, des murmures,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 263.49,
+   "fin": 267.04999999999995,
+   "texte": "pareils à des cris lointains ou au langage des anges.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 267.09,
+   "fin": 268.76,
+   "texte": "Je voudrais me rendormir.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 269.91,
+   "fin": 273.95,
+   "texte": "Je comprends que les ancêtres m’ont suivie jusque dans mon appartement.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 273.99,
+   "fin": 276.66,
+   "texte": "Ils sont là, dans mon salon.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 277.93,
+   "fin": 282.81,
+   "texte": "Les Aya’a restent près de moi. Leur présence est ferme, silencieuse.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 282.85,
+   "fin": 284.76,
+   "texte": "Elles semblent me garder.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 286.93,
+   "fin": 290.37,
+   "texte": "Ils ne partent pas. J’ai l’impression qu’ils attendent",
+   "qui": "mouda"
+  },
+  {
+   "debut": 290.41,
+   "fin": 293.44,
+   "texte": "que je retrouve la mélodie et que je la consigne.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 294.23,
+   "fin": 295.98999999999995,
+   "texte": "Les voix deviennent plus pressantes.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 296.03,
+   "fin": 300.34,
+   "texte": "Je prends mon téléphone au chevet du lit, pour ne pas oublier ce chant.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 304.41,
+   "fin": 308.503,
+   "texte": "Je chante, puis j’enregistre cette mélodie en langue maka,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 308.543,
+   "fin": 311.8,
+   "texte": "telle qu’elle m’a été donnée dans mon sommeil.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 322.51,
+   "fin": 327.34999999999997,
+   "texte": "Les ancêtres restent autour de moi. Ils veillent jusqu’à la dernière note,",
+   "qui": "mouda"
+  },
+  {
+   "debut": 327.39,
+   "fin": 330.3,
+   "texte": "jusqu’à ce que le message soit enregistré.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 333.23,
+   "fin": 336.46,
+   "texte": "Quand je termine, les présences disparaissent.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 339.03,
+   "fin": 341.257,
+   "texte": "YAYAKEE est l’hymne du trône.",
+   "qui": "mouda"
+  },
+  {
+   "debut": 341.297,
+   "fin": 344.1,
+   "texte": "Et mon voyage ne fait que commencer.",
+   "qui": "mouda"
+  }
+ ]
+}

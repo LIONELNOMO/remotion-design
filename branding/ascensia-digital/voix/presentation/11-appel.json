@@ -1,0 +1,115 @@
+{
+ "texte": "Contactez-nous au six cent quatre-vingt-dix-neuf, cinq cent quatre-vingt-dix-huit, cinq cent quatorze, ou par mail : direction, arobase, ascensia tiret digital, point online.",
+ "mots": [
+  {
+   "mot": "Contactez-nous",
+   "debut": 0,
+   "fin": 0.72
+  },
+  {
+   "mot": "au",
+   "debut": 0.8,
+   "fin": 0.96
+  },
+  {
+   "mot": "six",
+   "debut": 1.04,
+   "fin": 1.12
+  },
+  {
+   "mot": "cent",
+   "debut": 1.2,
+   "fin": 1.28
+  },
+  {
+   "mot": "quatre-vingt-dix-neuf,",
+   "debut": 1.36,
+   "fin": 2.48
+  },
+  {
+   "mot": "cinq",
+   "debut": 2.56,
+   "fin": 2.64
+  },
+  {
+   "mot": "cent",
+   "debut": 2.72,
+   "fin": 2.8
+  },
+  {
+   "mot": "quatre-vingt-dix-huit,",
+   "debut": 2.88,
+   "fin": 3.96
+  },
+  {
+   "mot": "cinq",
+   "debut": 4,
+   "fin": 4.08
+  },
+  {
+   "mot": "cent",
+   "debut": 4.16,
+   "fin": 4.32
+  },
+  {
+   "mot": "quatorze,",
+   "debut": 4.36,
+   "fin": 5.253
+  },
+  {
+   "mot": "ou",
+   "debut": 5.307,
+   "fin": 5.36
+  },
+  {
+   "mot": "par",
+   "debut": 5.44,
+   "fin": 5.52
+  },
+  {
+   "mot": "mail",
+   "debut": 5.6,
+   "fin": 6.24
+  },
+  {
+   "mot": ":",
+   "debut": 6.267,
+   "fin": 6.293
+  },
+  {
+   "mot": "direction,",
+   "debut": 6.32,
+   "fin": 7
+  },
+  {
+   "mot": "arobase,",
+   "debut": 7.04,
+   "fin": 7.813
+  },
+  {
+   "mot": "ascensia",
+   "debut": 7.867,
+   "fin": 8.48
+  },
+  {
+   "mot": "tiret",
+   "debut": 8.56,
+   "fin": 8.88
+  },
+  {
+   "mot": "digital,",
+   "debut": 9.24,
+   "fin": 9.68
+  },
+  {
+   "mot": "point",
+   "debut": 9.84,
+   "fin": 10
+  },
+  {
+   "mot": "online.",
+   "debut": 10.08,
+   "fin": 11.28
+  }
+ ]
+}

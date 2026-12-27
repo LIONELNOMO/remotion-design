@@ -1,0 +1,90 @@
+{
+ "texte": "[moved] Les ancêtres sont là, vaquant à leurs occupations… Les morts ne seraient-ils donc… pas morts ?",
+ "mots": [
+  {
+   "mot": "[moved]",
+   "debut": 0,
+   "fin": 0.144
+  },
+  {
+   "mot": "Les",
+   "debut": 0.192,
+   "fin": 0.24
+  },
+  {
+   "mot": "ancêtres",
+   "debut": 0.32,
+   "fin": 0.8
+  },
+  {
+   "mot": "sont",
+   "debut": 0.84,
+   "fin": 1.04
+  },
+  {
+   "mot": "là,",
+   "debut": 1.16,
+   "fin": 1.6
+  },
+  {
+   "mot": "vaquant",
+   "debut": 1.68,
+   "fin": 2
+  },
+  {
+   "mot": "à",
+   "debut": 2.04,
+   "fin": 2.08
+  },
+  {
+   "mot": "leurs",
+   "debut": 2.2,
+   "fin": 2.32
+  },
+  {
+   "mot": "occupations…",
+   "debut": 2.44,
+   "fin": 3.84
+  },
+  {
+   "mot": "Les",
+   "debut": 3.92,
+   "fin": 4.08
+  },
+  {
+   "mot": "morts",
+   "debut": 4.16,
+   "fin": 4.32
+  },
+  {
+   "mot": "ne",
+   "debut": 4.36,
+   "fin": 4.4
+  },
+  {
+   "mot": "seraient-ils",
+   "debut": 4.48,
+   "fin": 4.96
+  },
+  {
+   "mot": "donc…",
+   "debut": 5.04,
+   "fin": 5.84
+  },
+  {
+   "mot": "pas",
+   "debut": 5.92,
+   "fin": 6
+  },
+  {
+   "mot": "morts",
+   "debut": 6.04,
+   "fin": 6.4
+  },
+  {
+   "mot": "?",
+   "debut": 7.04,
+   "fin": 7.12
+  }
+ ]
+}

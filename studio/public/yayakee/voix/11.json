@@ -1,0 +1,110 @@
+{
+ "texte": "Elles portent des kaba marron, pointillés de noir, des ceintures de tissu autour des hanches, et des foulards sur la tête.",
+ "mots": [
+  {
+   "mot": "Elles",
+   "debut": 0,
+   "fin": 0.16
+  },
+  {
+   "mot": "portent",
+   "debut": 0.28,
+   "fin": 0.48
+  },
+  {
+   "mot": "des",
+   "debut": 0.56,
+   "fin": 0.64
+  },
+  {
+   "mot": "kaba",
+   "debut": 0.68,
+   "fin": 0.96
+  },
+  {
+   "mot": "marron,",
+   "debut": 1,
+   "fin": 1.68
+  },
+  {
+   "mot": "pointillés",
+   "debut": 1.84,
+   "fin": 2.16
+  },
+  {
+   "mot": "de",
+   "debut": 2.24,
+   "fin": 2.32
+  },
+  {
+   "mot": "noir,",
+   "debut": 2.36,
+   "fin": 3.12
+  },
+  {
+   "mot": "des",
+   "debut": 3.2,
+   "fin": 3.28
+  },
+  {
+   "mot": "ceintures",
+   "debut": 3.32,
+   "fin": 3.68
+  },
+  {
+   "mot": "de",
+   "debut": 3.76,
+   "fin": 3.84
+  },
+  {
+   "mot": "tissu",
+   "debut": 3.88,
+   "fin": 4.16
+  },
+  {
+   "mot": "autour",
+   "debut": 4.24,
+   "fin": 4.48
+  },
+  {
+   "mot": "des",
+   "debut": 4.56,
+   "fin": 4.64
+  },
+  {
+   "mot": "hanches,",
+   "debut": 4.72,
+   "fin": 5.32
+  },
+  {
+   "mot": "et",
+   "debut": 5.36,
+   "fin": 5.44
+  },
+  {
+   "mot": "des",
+   "debut": 5.52,
+   "fin": 5.6
+  },
+  {
+   "mot": "foulards",
+   "debut": 5.653,
+   "fin": 5.92
+  },
+  {
+   "mot": "sur",
+   "debut": 6,
+   "fin": 6.08
+  },
+  {
+   "mot": "la",
+   "debut": 6.16,
+   "fin": 6.24
+  },
+  {
+   "mot": "tête.",
+   "debut": 6.28,
+   "fin": 7.2
+  }
+ ]
+}

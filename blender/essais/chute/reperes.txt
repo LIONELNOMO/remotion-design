@@ -1,0 +1,7 @@
+Repères de la chute (30 i/s) pour caler le son dans Remotion
+choc 1 : image 43 (1.40 s)
+choc 2 : image 46 (1.50 s)
+choc 3 : image 65 (2.13 s)
+choc 4 : image 69 (2.27 s)
+téléphone immobile : image 86 (2.83 s)
+montée caméra : images 81-129

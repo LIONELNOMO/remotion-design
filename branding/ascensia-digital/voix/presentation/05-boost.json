@@ -1,0 +1,70 @@
+{
+ "texte": "On crée vos affiches, on gère vos publicités, et vos clients vous trouvent.",
+ "mots": [
+  {
+   "mot": "On",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "crée",
+   "debut": 0.16,
+   "fin": 0.32
+  },
+  {
+   "mot": "vos",
+   "debut": 0.4,
+   "fin": 0.48
+  },
+  {
+   "mot": "affiches,",
+   "debut": 0.56,
+   "fin": 1.32
+  },
+  {
+   "mot": "on",
+   "debut": 1.36,
+   "fin": 1.44
+  },
+  {
+   "mot": "gère",
+   "debut": 1.52,
+   "fin": 1.68
+  },
+  {
+   "mot": "vos",
+   "debut": 1.76,
+   "fin": 1.84
+  },
+  {
+   "mot": "publicités,",
+   "debut": 1.92,
+   "fin": 2.76
+  },
+  {
+   "mot": "et",
+   "debut": 2.8,
+   "fin": 2.88
+  },
+  {
+   "mot": "vos",
+   "debut": 2.96,
+   "fin": 3.04
+  },
+  {
+   "mot": "clients",
+   "debut": 3.2,
+   "fin": 3.36
+  },
+  {
+   "mot": "vous",
+   "debut": 3.44,
+   "fin": 3.52
+  },
+  {
+   "mot": "trouvent.",
+   "debut": 3.6,
+   "fin": 4.56
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "texte": "Nos formations vous font gagner du temps, sur Word, Excel et Sage.",
+ "mots": [
+  {
+   "mot": "Nos",
+   "debut": 0,
+   "fin": 0.16
+  },
+  {
+   "mot": "formations",
+   "debut": 0.24,
+   "fin": 0.8
+  },
+  {
+   "mot": "vous",
+   "debut": 0.88,
+   "fin": 0.96
+  },
+  {
+   "mot": "font",
+   "debut": 1.04,
+   "fin": 1.2
+  },
+  {
+   "mot": "gagner",
+   "debut": 1.24,
+   "fin": 1.52
+  },
+  {
+   "mot": "du",
+   "debut": 1.6,
+   "fin": 1.68
+  },
+  {
+   "mot": "temps,",
+   "debut": 1.76,
+   "fin": 2.2
+  },
+  {
+   "mot": "sur",
+   "debut": 2.24,
+   "fin": 2.4
+  },
+  {
+   "mot": "Word,",
+   "debut": 2.48,
+   "fin": 3
+  },
+  {
+   "mot": "Excel",
+   "debut": 3.04,
+   "fin": 3.6
+  },
+  {
+   "mot": "et",
+   "debut": 3.68,
+   "fin": 3.76
+  },
+  {
+   "mot": "Sage.",
+   "debut": 3.84,
+   "fin": 4.72
+  }
+ ]
+}

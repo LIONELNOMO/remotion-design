@@ -1,0 +1,100 @@
+{
+ "texte": "[anxious] Je me retrouve assise dans une pièce blanche, d’à peine un mètre carré… hermétiquement fermée. Tout paraît réel.",
+ "mots": [
+  {
+   "mot": "[anxious]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Je",
+   "debut": 0.08,
+   "fin": 0.12
+  },
+  {
+   "mot": "me",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "retrouve",
+   "debut": 0.32,
+   "fin": 0.64
+  },
+  {
+   "mot": "assise",
+   "debut": 0.76,
+   "fin": 1.04
+  },
+  {
+   "mot": "dans",
+   "debut": 1.093,
+   "fin": 1.2
+  },
+  {
+   "mot": "une",
+   "debut": 1.28,
+   "fin": 1.36
+  },
+  {
+   "mot": "pièce",
+   "debut": 1.4,
+   "fin": 1.6
+  },
+  {
+   "mot": "blanche,",
+   "debut": 1.68,
+   "fin": 2.32
+  },
+  {
+   "mot": "d’à",
+   "debut": 2.4,
+   "fin": 2.56
+  },
+  {
+   "mot": "peine",
+   "debut": 2.6,
+   "fin": 2.8
+  },
+  {
+   "mot": "un",
+   "debut": 2.88,
+   "fin": 2.96
+  },
+  {
+   "mot": "mètre",
+   "debut": 3.04,
+   "fin": 3.28
+  },
+  {
+   "mot": "carré…",
+   "debut": 3.36,
+   "fin": 4.16
+  },
+  {
+   "mot": "hermétiquement",
+   "debut": 4.28,
+   "fin": 4.8
+  },
+  {
+   "mot": "fermée.",
+   "debut": 4.88,
+   "fin": 5.36
+  },
+  {
+   "mot": "Tout",
+   "debut": 6,
+   "fin": 6.16
+  },
+  {
+   "mot": "paraît",
+   "debut": 6.28,
+   "fin": 6.48
+  },
+  {
+   "mot": "réel.",
+   "debut": 6.56,
+   "fin": 7.12
+  }
+ ]
+}

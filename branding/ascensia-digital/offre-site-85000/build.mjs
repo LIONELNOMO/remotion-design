@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {createRequire} from 'node:module';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const require=createRequire(path.resolve(root,'../../..','.agents/skills/reanimate/scripts/package.json'));
+const {chromium}=require('playwright');
+const data=(name,mime='image/png')=>`data:${mime};base64,${fs.readFileSync(path.join(root,'assets',name)).toString('base64')}`;
+const html=`<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=1080"><title>Ascensia Digital — Site web à 85 000 FCFA</title><style>
+@font-face{font-family:Display;src:url('${data('BigShoulders-Bold.ttf','font/ttf')}');font-weight:700}
+@font-face{font-family:Outfit;src:url('${data('Outfit-Bold.ttf','font/ttf')}');font-weight:700}
+@font-face{font-family:Work;src:url('${data('WorkSans-Regular.ttf','font/ttf')}')}
+*{box-sizing:border-box}html,body{margin:0;padding:0;width:1080px;height:1350px;background:#f4f3ef;color:#102e3d}body{font-family:Work,sans-serif}.poster{position:relative;width:1080px;height:1350px;overflow:hidden;isolation:isolate}h1,h2,p{margin:0}.brand{position:absolute;top:33px;left:300px;width:480px;height:145px;object-fit:contain;z-index:4}.photo{position:absolute;left:-72px;top:166px;width:790px;height:auto;z-index:1}.offer{position:absolute;left:624px;top:257px;width:400px;z-index:2}.offer h1{font-family:Display;font-size:65px;font-weight:700;line-height:1;background:#102e3d;color:white;padding:15px 19px 19px;width:383px}.premium{display:inline-block;background:#11b3a4;font-family:Outfit;font-size:46px;line-height:1;padding:14px 23px 18px;transform:rotate(-3deg);margin:7px 0 29px 3px}.price{background:#11b3a4;padding:17px 22px 19px;transform:rotate(-1deg);width:397px}.amount{font-family:Display;font-size:142px;line-height:1;font-weight:700;letter-spacing:-1px;white-space:nowrap}.currency{font-family:Display;font-weight:700;font-size:57px;line-height:1;margin-top:7px}.included{margin-top:27px}.year{font-family:Display;font-size:66px;line-height:1;color:#102e3d;display:inline-block;border-bottom:6px solid #11b3a4;margin-bottom:12px;padding-bottom:6px}.hosting{font-family:Display;font-weight:700;font-size:43px;line-height:1.07;letter-spacing:.4px;background:#102e3d;color:white;padding:13px 17px 16px;transform:rotate(-2deg)}.domain{font-family:Outfit;font-size:30px;line-height:1.18;margin-top:24px;padding:17px 18px 19px;background:#d4f1e9;color:#102e3d;transform:rotate(1deg)}.plus{color:#078578}.footer{position:absolute;bottom:0;left:0;right:0;height:231px;background:#f4f3ef;z-index:3;text-align:center;padding:27px 30px 20px}.footer:before{content:'';position:absolute;top:0;left:65px;right:65px;height:3px;background:#11b3a4}.cta{font-size:28px;line-height:1.2}.phone{font-family:Outfit;font-weight:700;font-size:46px;line-height:1.2;margin:7px 0 17px}.phone span{color:#078f82}.links{display:flex;justify-content:center;gap:32px;align-items:center;font-size:25px}.site{font-family:Outfit;font-weight:700;font-size:27px}.divider{height:25px;width:2px;background:#11b3a4}.footnote{font-size:20px;margin-top:15px;color:#526b72}
+.amount{font-size:130px}
+</style><body><main class="poster">
+<img class="brand" src="${data('logo.png')}" alt="Ascensia Digital">
+<img class="photo" src="${data('portrait-telephone.png')}" alt="Portrait au téléphone adapté de la référence fournie">
+<section class="offer"><h1>UN SITE WEB</h1><p class="premium">PREMIUM ?</p><div class="price"><p class="amount">85 000</p><p class="currency">FCFA</p></div><div class="included"><p class="year">1 AN</p><p class="hosting">D’HÉBERGEMENT<br>OFFERT</p><p class="domain"><span class="plus">+</span> Nom de domaine<br>inclus</p></div></section>
+<footer class="footer"><p class="cta">Écrivez-nous sur WhatsApp</p><p class="phone"><span>+237</span> 699 598 514</p><div class="links"><p class="site">ascensia-digital.online</p><span class="divider"></span><p>direction@ascensia-digital.online</p></div><p class="footnote">Ascensia Digital · Yaoundé, Cameroun</p></footer>
+</main></body></html>`;
+const htmlPath=path.join(root,'affiche-editable.html');fs.writeFileSync(htmlPath,html);
+const mode=process.argv[2]||'preview';
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+try{
+const page=await browser.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:mode==='final'?3072/1080:1});
+await page.goto(pathToFileURL(htmlPath).href);await page.evaluate(()=>document.fonts.ready);await page.evaluate(async()=>Promise.all([...document.images].map(im=>im.decode())));
+const checks=await page.evaluate(()=>[...document.querySelectorAll('h1,h2,p')].map(el=>{const r=el.getBoundingClientRect();return{text:el.innerText,outside:r.left<0||r.top<0||r.right>1080||r.bottom>1350,overflow:el.scrollWidth>el.clientWidth+2};}));
+const output=path.join(root,'exports',mode==='final'?'ascensia-site-web-85000-UHD.png':'apercu.png');await page.screenshot({path:output});
+const b=fs.readFileSync(output);console.log(JSON.stringify({output,width:b.readUInt32BE(16),height:b.readUInt32BE(20),issues:checks.filter(c=>c.outside||c.overflow)},null,2));
+fs.writeFileSync(path.join(root,'verification-'+mode+'.json'),JSON.stringify(checks,null,2));
+}finally{await browser.close();}

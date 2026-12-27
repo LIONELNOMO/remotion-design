@@ -1,0 +1,85 @@
+{
+ "texte": "[whispers] Les Aya-a laissent un espace libre, au centre. Serait-ce un appel… qui m’est adressé ?",
+ "mots": [
+  {
+   "mot": "[whispers]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Les",
+   "debut": 0.08,
+   "fin": 0.32
+  },
+  {
+   "mot": "Aya-a",
+   "debut": 0.4,
+   "fin": 0.88
+  },
+  {
+   "mot": "laissent",
+   "debut": 0.92,
+   "fin": 1.12
+  },
+  {
+   "mot": "un",
+   "debut": 1.16,
+   "fin": 1.2
+  },
+  {
+   "mot": "espace",
+   "debut": 1.28,
+   "fin": 1.68
+  },
+  {
+   "mot": "libre,",
+   "debut": 1.76,
+   "fin": 2.32
+  },
+  {
+   "mot": "au",
+   "debut": 2.4,
+   "fin": 2.48
+  },
+  {
+   "mot": "centre.",
+   "debut": 2.56,
+   "fin": 3.6
+  },
+  {
+   "mot": "Serait-ce",
+   "debut": 3.68,
+   "fin": 3.92
+  },
+  {
+   "mot": "un",
+   "debut": 4,
+   "fin": 4.08
+  },
+  {
+   "mot": "appel…",
+   "debut": 4.2,
+   "fin": 4.88
+  },
+  {
+   "mot": "qui",
+   "debut": 4.96,
+   "fin": 5.04
+  },
+  {
+   "mot": "m’est",
+   "debut": 5.093,
+   "fin": 5.2
+  },
+  {
+   "mot": "adressé",
+   "debut": 5.36,
+   "fin": 5.6
+  },
+  {
+   "mot": "?",
+   "debut": 6.32,
+   "fin": 6.4
+  }
+ ]
+}

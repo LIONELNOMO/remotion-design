@@ -1,0 +1,85 @@
+{
+ "texte": "[nervous] Je suis revenue dans mon lit parisien… mais je sens des présences, autour de moi.",
+ "mots": [
+  {
+   "mot": "[nervous]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Je",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "suis",
+   "debut": 0.24,
+   "fin": 0.4
+  },
+  {
+   "mot": "revenue",
+   "debut": 0.48,
+   "fin": 0.72
+  },
+  {
+   "mot": "dans",
+   "debut": 0.76,
+   "fin": 0.88
+  },
+  {
+   "mot": "mon",
+   "debut": 0.96,
+   "fin": 1.04
+  },
+  {
+   "mot": "lit",
+   "debut": 1.12,
+   "fin": 1.2
+  },
+  {
+   "mot": "parisien…",
+   "debut": 1.28,
+   "fin": 2.4
+  },
+  {
+   "mot": "mais",
+   "debut": 2.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "je",
+   "debut": 2.88,
+   "fin": 2.96
+  },
+  {
+   "mot": "sens",
+   "debut": 3.04,
+   "fin": 3.2
+  },
+  {
+   "mot": "des",
+   "debut": 3.28,
+   "fin": 3.36
+  },
+  {
+   "mot": "présences,",
+   "debut": 3.48,
+   "fin": 4.16
+  },
+  {
+   "mot": "autour",
+   "debut": 4.24,
+   "fin": 4.4
+  },
+  {
+   "mot": "de",
+   "debut": 4.48,
+   "fin": 4.56
+  },
+  {
+   "mot": "moi.",
+   "debut": 4.6,
+   "fin": 4.96
+  }
+ ]
+}

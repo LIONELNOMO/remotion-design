@@ -1,0 +1,869 @@
+[
+  {
+    "name": "flyer-01-geometrique",
+    "mode": "final",
+    "actual": [
+      2880,
+      3840
+    ],
+    "images": [
+      {
+        "alt": "Ascensia Digital",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      },
+      {
+        "alt": "Portrait illustratif d’une professionnelle africaine avec un ordinateur",
+        "loaded": true,
+        "native": [
+          1024,
+          1536
+        ]
+      }
+    ],
+    "text": [
+      {
+        "text": "Faites monter\nvotre business.",
+        "rect": [
+          63,
+          165,
+          535,
+          161.15625
+        ],
+        "size": 79,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "De votre idée à sa réalisation,\navançons ensemble.",
+        "rect": [
+          63,
+          357.15625,
+          395,
+          75.59375
+        ],
+        "size": 27,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Visibilité & publicité",
+        "rect": [
+          136,
+          683,
+          326.5,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Affiches, réseaux sociaux,\npublicités et suivi WhatsApp.",
+        "rect": [
+          136,
+          724.34375,
+          326.5,
+          62.53125
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Sites, applis & logiciels",
+        "rect": [
+          136,
+          816.875,
+          314.125,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Web, mobile, stocks, ventes\net gestion financière.",
+        "rect": [
+          136,
+          858.21875,
+          314.125,
+          62.53125
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Masterclass business",
+        "rect": [
+          136,
+          950.75,
+          340.25,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "E-commerce, marketing\net développement des ventes.",
+        "rect": [
+          136,
+          992.09375,
+          340.25,
+          62.53125
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Formations TIC sur mesure",
+        "rect": [
+          136,
+          1084.625,
+          359.15625,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Pour vous et vos employés :\nWord, Excel, Publisher, Sage,\naffiches et programmation web.",
+        "rect": [
+          136,
+          1125.96875,
+          359.15625,
+          93.796875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Vos logiciels.\nEssai gratuit.",
+        "rect": [
+          712,
+          1064,
+          285,
+          72.78125
+        ],
+        "size": 35,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Testez leur utilité\ndans votre activité.",
+        "rect": [
+          712,
+          1149.78125,
+          285,
+          57.1875
+        ],
+        "size": 22,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "+237 699 598 514",
+        "rect": [
+          102,
+          1311.5,
+          256,
+          35
+        ],
+        "size": 30,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "direction@ascensia-digital.online",
+        "rect": [
+          492,
+          1314.5,
+          405,
+          29
+        ],
+        "size": 25,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Yaoundé, Cameroun",
+        "rect": [
+          102,
+          1363.5,
+          223.296875,
+          27
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "ascencia-digital.online",
+        "rect": [
+          492,
+          1362.5,
+          273.734375,
+          29
+        ],
+        "size": 25,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      }
+    ],
+    "body": [
+      1080,
+      1440
+    ]
+  },
+  {
+    "name": "flyer-02-accompagnement",
+    "mode": "final",
+    "actual": [
+      3840,
+      3840
+    ],
+    "images": [
+      {
+        "alt": "Illustration d’un entrepreneur africain travaillant dans un bureau à Yaoundé",
+        "loaded": true,
+        "native": [
+          1254,
+          1254
+        ]
+      },
+      {
+        "alt": "Ascensia Digital",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      }
+    ],
+    "text": [
+      {
+        "text": "De l’idée\nà l’action.",
+        "rect": [
+          59,
+          435,
+          606.1875,
+          157.0625
+        ],
+        "size": 77,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Un partenaire pour faire grandir votre activité.",
+        "rect": [
+          59,
+          608.0625,
+          606.1875,
+          35.09375
+        ],
+        "size": 27,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Visibilité & publicité",
+        "rect": [
+          116,
+          666,
+          326.5,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Affiches, réseaux sociaux,\npublicités et suivi WhatsApp.",
+        "rect": [
+          116,
+          705.34375,
+          326.5,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Sites, applis & logiciels",
+        "rect": [
+          620,
+          666,
+          314.125,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Web, mobile, stocks, ventes\net gestion financière.",
+        "rect": [
+          620,
+          705.34375,
+          314.125,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Masterclass business",
+        "rect": [
+          116,
+          783.21875,
+          340.25,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "E-commerce, marketing\net développement des ventes.",
+        "rect": [
+          116,
+          822.5625,
+          340.25,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Formations TIC sur mesure",
+        "rect": [
+          620,
+          783.21875,
+          359.15625,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Pour vous et vos employés :\nWord, Excel, Publisher, Sage,\naffiches et programmation web.",
+        "rect": [
+          620,
+          822.5625,
+          359.15625,
+          88.3125
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "+237 699 598 514",
+        "rect": [
+          93,
+          998,
+          221.859375,
+          30
+        ],
+        "size": 26,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "direction@ascensia-digital.online",
+        "rect": [
+          467,
+          999.5,
+          372.609375,
+          27
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Yaoundé, Cameroun",
+        "rect": [
+          93,
+          1039,
+          203.875,
+          25
+        ],
+        "size": 21,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "ascencia-digital.online",
+        "rect": [
+          467,
+          1038,
+          251.828125,
+          27
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      }
+    ],
+    "body": [
+      1080,
+      1080
+    ]
+  },
+  {
+    "name": "flyer-03-solutions",
+    "mode": "final",
+    "actual": [
+      3840,
+      3840
+    ],
+    "images": [
+      {
+        "alt": "Portrait illustratif d’une entrepreneure africaine avec son ordinateur",
+        "loaded": true,
+        "native": [
+          1122,
+          1402
+        ]
+      },
+      {
+        "alt": "Ascensia Digital",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      }
+    ],
+    "text": [
+      {
+        "text": "Logiciels sur mesure",
+        "rect": [
+          738,
+          73,
+          253,
+          25
+        ],
+        "size": 21,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Plus visible.\nMieux équipé.",
+        "rect": [
+          60,
+          215,
+          600,
+          144.1875
+        ],
+        "size": 70,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Des solutions et des compétences\npour développer votre activité.",
+        "rect": [
+          60,
+          375.1875,
+          470,
+          62.375
+        ],
+        "size": 24,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Visibilité & publicité",
+        "rect": [
+          113,
+          474,
+          326.5,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Affiches, réseaux sociaux,\npublicités et suivi WhatsApp.",
+        "rect": [
+          113,
+          512.34375,
+          326.5,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Sites, applis & logiciels",
+        "rect": [
+          113,
+          586.21875,
+          314.125,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Web, mobile, stocks, ventes\net gestion financière.",
+        "rect": [
+          113,
+          624.5625,
+          314.125,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Masterclass business",
+        "rect": [
+          113,
+          698.4375,
+          340.25,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "E-commerce, marketing\net développement des ventes.",
+        "rect": [
+          113,
+          736.78125,
+          340.25,
+          58.875
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Formations TIC sur mesure",
+        "rect": [
+          113,
+          810.65625,
+          359.15625,
+          33.34375
+        ],
+        "size": 29,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Pour vous et vos employés :\nWord, Excel, Publisher, Sage,\naffiches et programmation web.",
+        "rect": [
+          113,
+          849,
+          359.15625,
+          88.3125
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "+237 699 598 514",
+        "rect": [
+          99,
+          979,
+          256,
+          35
+        ],
+        "size": 30,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "direction@ascensia-digital.online",
+        "rect": [
+          99,
+          1030,
+          356.40625,
+          25
+        ],
+        "size": 22,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Yaoundé, Cameroun",
+        "rect": [
+          797.703125,
+          983,
+          223.296875,
+          27
+        ],
+        "size": 23,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "ascencia-digital.online",
+        "rect": [
+          780.109375,
+          1030,
+          240.890625,
+          25
+        ],
+        "size": 22,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      }
+    ],
+    "body": [
+      1080,
+      1080
+    ]
+  },
+  {
+    "name": "carte-visite-recto",
+    "mode": "final",
+    "actual": [
+      3840,
+      2347
+    ],
+    "images": [
+      {
+        "alt": "Ascensia Digital",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      }
+    ],
+    "text": [
+      {
+        "text": "Faites monter votre business.",
+        "rect": [
+          466,
+          341.65625,
+          542,
+          37.5
+        ],
+        "size": 30,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Visibilité, digitalisation\net formations TIC en entreprise.",
+        "rect": [
+          466,
+          440.15625,
+          542,
+          63
+        ],
+        "size": 21,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "ascencia-digital.online",
+        "rect": [
+          466,
+          530.15625,
+          542,
+          29
+        ],
+        "size": 25,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      }
+    ],
+    "body": [
+      1080,
+      660
+    ]
+  },
+  {
+    "name": "carte-visite-verso",
+    "mode": "final",
+    "actual": [
+      3840,
+      2347
+    ],
+    "images": [
+      {
+        "alt": "Ascensia Digital",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      },
+      {
+        "alt": "Symbole A Ascensia",
+        "loaded": true,
+        "native": [
+          2172,
+          724
+        ]
+      }
+    ],
+    "text": [
+      {
+        "text": "Votre partenaire digital.",
+        "rect": [
+          79,
+          178,
+          287.453125,
+          29
+        ],
+        "size": 25,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Téléphone / WhatsApp",
+        "rect": [
+          157,
+          238,
+          221.453125,
+          24
+        ],
+        "size": 20,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "+237 699 598 514",
+        "rect": [
+          157,
+          262,
+          285.234375,
+          46.25
+        ],
+        "size": 37,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "direction@ascensia-digital.online",
+        "rect": [
+          157,
+          344.5,
+          421.203125,
+          32.5
+        ],
+        "size": 26,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Yaoundé, Cameroun",
+        "rect": [
+          157,
+          423,
+          291.25,
+          37.5
+        ],
+        "size": 30,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "ascencia-digital.online",
+        "rect": [
+          157,
+          505.25,
+          306.578125,
+          35
+        ],
+        "size": 28,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      },
+      {
+        "text": "Formations TIC pour vos équipes.",
+        "rect": [
+          79,
+          592,
+          343.375,
+          25
+        ],
+        "size": 21,
+        "outside": false,
+        "overflow": false,
+        "covered": false
+      }
+    ],
+    "body": [
+      1080,
+      660
+    ]
+  }
+]

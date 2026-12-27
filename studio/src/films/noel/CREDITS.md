@@ -1,0 +1,3 @@
+# Crédits
+Voix fournie par le client, fichier ElevenLabs Jessica du 15 décembre 2026 à 14 h 36. Texte, tarif et numéro fournis par le client. Les portraits, les accessoires de fête, les scènes de salon et les affiches de cinéma sont des créations illustratives générées avec ImageGen pour ce projet. Les affiches sont fictives. Aucun extrait de film, portrait des références, numéro ni son des spots de référence n’est repris.
+Musique, habillage sonore, rubans, ornementation et composition réalisés pour ce spot. La mention Netflix désigne le service proposé par le vendeur. Le prix et le contact ne sont pas présentés comme ceux du service client Netflix.

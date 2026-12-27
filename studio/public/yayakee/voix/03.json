@@ -1,0 +1,115 @@
+{
+ "texte": "Mon téléphone est là, près de mon lit. Je ne sais pas encore qu’il devra conserver un message… venu de si loin.",
+ "mots": [
+  {
+   "mot": "Mon",
+   "debut": 0,
+   "fin": 0.16
+  },
+  {
+   "mot": "téléphone",
+   "debut": 0.2,
+   "fin": 0.56
+  },
+  {
+   "mot": "est",
+   "debut": 0.64,
+   "fin": 0.72
+  },
+  {
+   "mot": "là,",
+   "debut": 0.8,
+   "fin": 1.2
+  },
+  {
+   "mot": "près",
+   "debut": 1.24,
+   "fin": 1.36
+  },
+  {
+   "mot": "de",
+   "debut": 1.4,
+   "fin": 1.44
+  },
+  {
+   "mot": "mon",
+   "debut": 1.52,
+   "fin": 1.6
+  },
+  {
+   "mot": "lit.",
+   "debut": 1.72,
+   "fin": 2.48
+  },
+  {
+   "mot": "Je",
+   "debut": 2.52,
+   "fin": 2.56
+  },
+  {
+   "mot": "ne",
+   "debut": 2.64,
+   "fin": 2.68
+  },
+  {
+   "mot": "sais",
+   "debut": 2.72,
+   "fin": 2.88
+  },
+  {
+   "mot": "pas",
+   "debut": 2.96,
+   "fin": 3.04
+  },
+  {
+   "mot": "encore",
+   "debut": 3.12,
+   "fin": 3.36
+  },
+  {
+   "mot": "qu’il",
+   "debut": 3.4,
+   "fin": 3.52
+  },
+  {
+   "mot": "devra",
+   "debut": 3.6,
+   "fin": 3.84
+  },
+  {
+   "mot": "conserver",
+   "debut": 3.92,
+   "fin": 4.32
+  },
+  {
+   "mot": "un",
+   "debut": 4.36,
+   "fin": 4.4
+  },
+  {
+   "mot": "message…",
+   "debut": 4.68,
+   "fin": 5.44
+  },
+  {
+   "mot": "venu",
+   "debut": 5.52,
+   "fin": 5.76
+  },
+  {
+   "mot": "de",
+   "debut": 5.88,
+   "fin": 6
+  },
+  {
+   "mot": "si",
+   "debut": 6.08,
+   "fin": 6.16
+  },
+  {
+   "mot": "loin.",
+   "debut": 6.24,
+   "fin": 6.64
+  }
+ ]
+}

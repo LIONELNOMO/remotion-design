@@ -1,0 +1,125 @@
+{
+ "texte": "Il vous faut une application ? Décrivez-la. On s’engage à la concevoir. Vous l’utilisez d’abord. On forme votre personnel. Et vous payez seulement après.",
+ "mots": [
+  {
+   "mot": "Il",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "vous",
+   "debut": 0.16,
+   "fin": 0.32
+  },
+  {
+   "mot": "faut",
+   "debut": 0.347,
+   "fin": 0.4
+  },
+  {
+   "mot": "une",
+   "debut": 0.48,
+   "fin": 0.56
+  },
+  {
+   "mot": "application",
+   "debut": 1.04,
+   "fin": 1.52
+  },
+  {
+   "mot": "?",
+   "debut": 1.6,
+   "fin": 1.653
+  },
+  {
+   "mot": "Décrivez-la.",
+   "debut": 1.707,
+   "fin": 2.72
+  },
+  {
+   "mot": "On",
+   "debut": 2.8,
+   "fin": 2.88
+  },
+  {
+   "mot": "s’engage",
+   "debut": 2.92,
+   "fin": 3.36
+  },
+  {
+   "mot": "à",
+   "debut": 3.387,
+   "fin": 3.413
+  },
+  {
+   "mot": "la",
+   "debut": 3.44,
+   "fin": 3.52
+  },
+  {
+   "mot": "concevoir.",
+   "debut": 3.6,
+   "fin": 4.68
+  },
+  {
+   "mot": "Vous",
+   "debut": 4.72,
+   "fin": 4.8
+  },
+  {
+   "mot": "l’utilisez",
+   "debut": 4.907,
+   "fin": 5.36
+  },
+  {
+   "mot": "d’abord.",
+   "debut": 5.387,
+   "fin": 6.12
+  },
+  {
+   "mot": "On",
+   "debut": 6.16,
+   "fin": 6.4
+  },
+  {
+   "mot": "forme",
+   "debut": 6.48,
+   "fin": 6.72
+  },
+  {
+   "mot": "votre",
+   "debut": 6.76,
+   "fin": 6.96
+  },
+  {
+   "mot": "personnel.",
+   "debut": 7.12,
+   "fin": 7.88
+  },
+  {
+   "mot": "Et",
+   "debut": 7.92,
+   "fin": 8
+  },
+  {
+   "mot": "vous",
+   "debut": 8.08,
+   "fin": 8.16
+  },
+  {
+   "mot": "payez",
+   "debut": 8.24,
+   "fin": 8.56
+  },
+  {
+   "mot": "seulement",
+   "debut": 8.64,
+   "fin": 8.96
+  },
+  {
+   "mot": "après.",
+   "debut": 9.44,
+   "fin": 10
+  }
+ ]
+}

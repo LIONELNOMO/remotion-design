@@ -1,0 +1,120 @@
+{
+ "texte": "[whispers] De mes yeux, je ne vois rien au-dehors. Mon corps reste prisonnier de cet espace… mais je sens qu’une autre vision s’ouvre.",
+ "mots": [
+  {
+   "mot": "[whispers]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "De",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "mes",
+   "debut": 0.28,
+   "fin": 0.4
+  },
+  {
+   "mot": "yeux,",
+   "debut": 0.48,
+   "fin": 0.96
+  },
+  {
+   "mot": "je",
+   "debut": 1.04,
+   "fin": 1.12
+  },
+  {
+   "mot": "ne",
+   "debut": 1.16,
+   "fin": 1.2
+  },
+  {
+   "mot": "vois",
+   "debut": 1.28,
+   "fin": 1.44
+  },
+  {
+   "mot": "rien",
+   "debut": 1.56,
+   "fin": 1.68
+  },
+  {
+   "mot": "au-dehors.",
+   "debut": 1.76,
+   "fin": 2.8
+  },
+  {
+   "mot": "Mon",
+   "debut": 2.92,
+   "fin": 3.04
+  },
+  {
+   "mot": "corps",
+   "debut": 3.12,
+   "fin": 3.28
+  },
+  {
+   "mot": "reste",
+   "debut": 3.44,
+   "fin": 3.6
+  },
+  {
+   "mot": "prisonnier",
+   "debut": 3.68,
+   "fin": 4.08
+  },
+  {
+   "mot": "de",
+   "debut": 4.16,
+   "fin": 4.24
+  },
+  {
+   "mot": "cet",
+   "debut": 4.293,
+   "fin": 4.4
+  },
+  {
+   "mot": "espace…",
+   "debut": 4.48,
+   "fin": 5.6
+  },
+  {
+   "mot": "mais",
+   "debut": 5.64,
+   "fin": 5.76
+  },
+  {
+   "mot": "je",
+   "debut": 5.8,
+   "fin": 5.84
+  },
+  {
+   "mot": "sens",
+   "debut": 6,
+   "fin": 6.16
+  },
+  {
+   "mot": "qu’une",
+   "debut": 6.24,
+   "fin": 6.4
+  },
+  {
+   "mot": "autre",
+   "debut": 6.48,
+   "fin": 6.64
+  },
+  {
+   "mot": "vision",
+   "debut": 6.72,
+   "fin": 7.04
+  },
+  {
+   "mot": "s’ouvre.",
+   "debut": 7.12,
+   "fin": 7.68
+  }
+ ]
+}

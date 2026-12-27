@@ -1,0 +1,100 @@
+{
+ "texte": "[mysterious] Les arbres, les herbes et les animaux semblent, eux aussi, habités. La forêt entière paraît vivante… et consciente.",
+ "mots": [
+  {
+   "mot": "[mysterious]",
+   "debut": 0,
+   "fin": 0.06
+  },
+  {
+   "mot": "Les",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "arbres,",
+   "debut": 0.4,
+   "fin": 1
+  },
+  {
+   "mot": "les",
+   "debut": 1.04,
+   "fin": 1.2
+  },
+  {
+   "mot": "herbes",
+   "debut": 1.28,
+   "fin": 1.52
+  },
+  {
+   "mot": "et",
+   "debut": 1.56,
+   "fin": 1.6
+  },
+  {
+   "mot": "les",
+   "debut": 1.68,
+   "fin": 1.76
+  },
+  {
+   "mot": "animaux",
+   "debut": 1.84,
+   "fin": 2.32
+  },
+  {
+   "mot": "semblent,",
+   "debut": 2.4,
+   "fin": 2.907
+  },
+  {
+   "mot": "eux",
+   "debut": 2.933,
+   "fin": 3.04
+  },
+  {
+   "mot": "aussi,",
+   "debut": 3.2,
+   "fin": 3.573
+  },
+  {
+   "mot": "habités.",
+   "debut": 3.627,
+   "fin": 4.773
+  },
+  {
+   "mot": "La",
+   "debut": 4.827,
+   "fin": 4.88
+  },
+  {
+   "mot": "forêt",
+   "debut": 5,
+   "fin": 5.28
+  },
+  {
+   "mot": "entière",
+   "debut": 5.36,
+   "fin": 5.84
+  },
+  {
+   "mot": "paraît",
+   "debut": 5.92,
+   "fin": 6.16
+  },
+  {
+   "mot": "vivante…",
+   "debut": 6.2,
+   "fin": 7.08
+  },
+  {
+   "mot": "et",
+   "debut": 7.12,
+   "fin": 7.2
+  },
+  {
+   "mot": "consciente.",
+   "debut": 7.28,
+   "fin": 8.56
+  }
+ ]
+}

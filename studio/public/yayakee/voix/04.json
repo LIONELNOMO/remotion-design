@@ -1,0 +1,95 @@
+{
+ "texte": "[tenderly] Une mélodie mélancolique m’enveloppe. Elle ressemble aux berceuses que nos Ya-aa, nos ancêtres femmes, chantaient en chœur.",
+ "mots": [
+  {
+   "mot": "[tenderly]",
+   "debut": 0,
+   "fin": 0.128
+  },
+  {
+   "mot": "Une",
+   "debut": 0.16,
+   "fin": 0.32
+  },
+  {
+   "mot": "mélodie",
+   "debut": 0.36,
+   "fin": 0.72
+  },
+  {
+   "mot": "mélancolique",
+   "debut": 0.8,
+   "fin": 1.36
+  },
+  {
+   "mot": "m’enveloppe.",
+   "debut": 1.44,
+   "fin": 2.64
+  },
+  {
+   "mot": "Elle",
+   "debut": 2.68,
+   "fin": 2.8
+  },
+  {
+   "mot": "ressemble",
+   "debut": 2.92,
+   "fin": 3.2
+  },
+  {
+   "mot": "aux",
+   "debut": 3.28,
+   "fin": 3.36
+  },
+  {
+   "mot": "berceuses",
+   "debut": 3.44,
+   "fin": 3.84
+  },
+  {
+   "mot": "que",
+   "debut": 3.92,
+   "fin": 4
+  },
+  {
+   "mot": "nos",
+   "debut": 4.08,
+   "fin": 4.16
+  },
+  {
+   "mot": "Ya-aa,",
+   "debut": 4.28,
+   "fin": 4.96
+  },
+  {
+   "mot": "nos",
+   "debut": 5.04,
+   "fin": 5.12
+  },
+  {
+   "mot": "ancêtres",
+   "debut": 5.2,
+   "fin": 5.68
+  },
+  {
+   "mot": "femmes,",
+   "debut": 5.76,
+   "fin": 6.32
+  },
+  {
+   "mot": "chantaient",
+   "debut": 6.4,
+   "fin": 6.72
+  },
+  {
+   "mot": "en",
+   "debut": 6.8,
+   "fin": 6.88
+  },
+  {
+   "mot": "chœur.",
+   "debut": 6.92,
+   "fin": 8
+  }
+ ]
+}

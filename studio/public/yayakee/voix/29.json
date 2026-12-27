@@ -1,0 +1,105 @@
+{
+ "texte": "[whispers] J’entends des voix, des murmures… pareils à des cris lointains, ou au langage des anges. Je voudrais me rendormir.",
+ "mots": [
+  {
+   "mot": "[whispers]",
+   "debut": 0,
+   "fin": 0.128
+  },
+  {
+   "mot": "J’entends",
+   "debut": 0.16,
+   "fin": 0.48
+  },
+  {
+   "mot": "des",
+   "debut": 0.56,
+   "fin": 0.64
+  },
+  {
+   "mot": "voix,",
+   "debut": 0.72,
+   "fin": 1.36
+  },
+  {
+   "mot": "des",
+   "debut": 1.44,
+   "fin": 1.52
+  },
+  {
+   "mot": "murmures…",
+   "debut": 1.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "pareils",
+   "debut": 2.84,
+   "fin": 3.04
+  },
+  {
+   "mot": "à",
+   "debut": 3.12,
+   "fin": 3.173
+  },
+  {
+   "mot": "des",
+   "debut": 3.227,
+   "fin": 3.28
+  },
+  {
+   "mot": "cris",
+   "debut": 3.32,
+   "fin": 3.44
+  },
+  {
+   "mot": "lointains,",
+   "debut": 3.52,
+   "fin": 4.4
+  },
+  {
+   "mot": "ou",
+   "debut": 4.44,
+   "fin": 4.48
+  },
+  {
+   "mot": "au",
+   "debut": 4.52,
+   "fin": 4.56
+  },
+  {
+   "mot": "langage",
+   "debut": 4.68,
+   "fin": 4.96
+  },
+  {
+   "mot": "des",
+   "debut": 5.04,
+   "fin": 5.2
+  },
+  {
+   "mot": "anges.",
+   "debut": 5.28,
+   "fin": 6.4
+  },
+  {
+   "mot": "Je",
+   "debut": 6.44,
+   "fin": 6.48
+  },
+  {
+   "mot": "voudrais",
+   "debut": 6.56,
+   "fin": 6.8
+  },
+  {
+   "mot": "me",
+   "debut": 6.84,
+   "fin": 6.88
+  },
+  {
+   "mot": "rendormir.",
+   "debut": 6.96,
+   "fin": 7.76
+  }
+ ]
+}

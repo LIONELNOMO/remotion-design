@@ -1,0 +1,95 @@
+{
+ "texte": "[astonished] Je comprends que les ancêtres m’ont suivie, jusque dans mon appartement. Ils sont là… dans mon salon.",
+ "mots": [
+  {
+   "mot": "[astonished]",
+   "debut": 0,
+   "fin": 0.128
+  },
+  {
+   "mot": "Je",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "comprends",
+   "debut": 0.32,
+   "fin": 0.68
+  },
+  {
+   "mot": "que",
+   "debut": 0.72,
+   "fin": 0.76
+  },
+  {
+   "mot": "les",
+   "debut": 0.8,
+   "fin": 0.88
+  },
+  {
+   "mot": "ancêtres",
+   "debut": 0.96,
+   "fin": 1.36
+  },
+  {
+   "mot": "m’ont",
+   "debut": 1.44,
+   "fin": 1.6
+  },
+  {
+   "mot": "suivie,",
+   "debut": 1.68,
+   "fin": 2.4
+  },
+  {
+   "mot": "jusque",
+   "debut": 2.48,
+   "fin": 2.8
+  },
+  {
+   "mot": "dans",
+   "debut": 2.827,
+   "fin": 2.88
+  },
+  {
+   "mot": "mon",
+   "debut": 2.96,
+   "fin": 3.04
+  },
+  {
+   "mot": "appartement.",
+   "debut": 3.12,
+   "fin": 4.2
+  },
+  {
+   "mot": "Ils",
+   "debut": 4.24,
+   "fin": 4.4
+  },
+  {
+   "mot": "sont",
+   "debut": 4.44,
+   "fin": 4.56
+  },
+  {
+   "mot": "là…",
+   "debut": 4.64,
+   "fin": 5.24
+  },
+  {
+   "mot": "dans",
+   "debut": 5.28,
+   "fin": 5.36
+  },
+  {
+   "mot": "mon",
+   "debut": 5.44,
+   "fin": 5.6
+  },
+  {
+   "mot": "salon.",
+   "debut": 5.72,
+   "fin": 6.56
+  }
+ ]
+}

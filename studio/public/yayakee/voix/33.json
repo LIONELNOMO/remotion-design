@@ -1,0 +1,105 @@
+{
+ "texte": "[urgent] Les voix deviennent plus pressantes. Je prends mon téléphone, au chevet du lit… pour ne pas oublier ce chant.",
+ "mots": [
+  {
+   "mot": "[urgent]",
+   "debut": 0,
+   "fin": 0.06
+  },
+  {
+   "mot": "Les",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "voix",
+   "debut": 0.28,
+   "fin": 0.4
+  },
+  {
+   "mot": "deviennent",
+   "debut": 0.48,
+   "fin": 0.8
+  },
+  {
+   "mot": "plus",
+   "debut": 0.88,
+   "fin": 0.96
+  },
+  {
+   "mot": "pressantes.",
+   "debut": 1.08,
+   "fin": 1.84
+  },
+  {
+   "mot": "Je",
+   "debut": 1.88,
+   "fin": 1.92
+  },
+  {
+   "mot": "prends",
+   "debut": 2,
+   "fin": 2.12
+  },
+  {
+   "mot": "mon",
+   "debut": 2.16,
+   "fin": 2.24
+  },
+  {
+   "mot": "téléphone,",
+   "debut": 2.28,
+   "fin": 2.88
+  },
+  {
+   "mot": "au",
+   "debut": 2.92,
+   "fin": 2.96
+  },
+  {
+   "mot": "chevet",
+   "debut": 3.04,
+   "fin": 3.28
+  },
+  {
+   "mot": "du",
+   "debut": 3.32,
+   "fin": 3.36
+  },
+  {
+   "mot": "lit…",
+   "debut": 3.44,
+   "fin": 4
+  },
+  {
+   "mot": "pour",
+   "debut": 4.04,
+   "fin": 4.08
+  },
+  {
+   "mot": "ne",
+   "debut": 4.16,
+   "fin": 4.32
+  },
+  {
+   "mot": "pas",
+   "debut": 4.4,
+   "fin": 4.48
+  },
+  {
+   "mot": "oublier",
+   "debut": 4.56,
+   "fin": 4.96
+  },
+  {
+   "mot": "ce",
+   "debut": 5,
+   "fin": 5.04
+  },
+  {
+   "mot": "chant.",
+   "debut": 5.2,
+   "fin": 5.84
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "flyer-01-geometrique",
+    "w": 1080,
+    "h": 1440,
+    "outW": 2880,
+    "outH": 3840,
+    "mm": [
+      180,
+      240
+    ]
+  },
+  {
+    "name": "flyer-02-accompagnement",
+    "w": 1080,
+    "h": 1080,
+    "outW": 3840,
+    "outH": 3840,
+    "mm": [
+      210,
+      210
+    ]
+  },
+  {
+    "name": "flyer-03-solutions",
+    "w": 1080,
+    "h": 1080,
+    "outW": 3840,
+    "outH": 3840,
+    "mm": [
+      210,
+      210
+    ]
+  },
+  {
+    "name": "carte-visite-recto",
+    "w": 1080,
+    "h": 660,
+    "outW": 3840,
+    "outH": 2347,
+    "mm": [
+      90,
+      55
+    ]
+  },
+  {
+    "name": "carte-visite-verso",
+    "w": 1080,
+    "h": 660,
+    "outW": 3840,
+    "outH": 2347,
+    "mm": [
+      90,
+      55
+    ]
+  }
+]

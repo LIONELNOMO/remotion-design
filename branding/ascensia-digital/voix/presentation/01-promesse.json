@@ -1,0 +1,55 @@
+{
+ "texte": "Avec Ascensia Digital, vendez plus et gérez mieux votre business.",
+ "mots": [
+  {
+   "mot": "Avec",
+   "debut": 0,
+   "fin": 0.32
+  },
+  {
+   "mot": "Ascensia",
+   "debut": 0.44,
+   "fin": 0.8
+  },
+  {
+   "mot": "Digital,",
+   "debut": 0.88,
+   "fin": 1.68
+  },
+  {
+   "mot": "vendez",
+   "debut": 1.76,
+   "fin": 2.16
+  },
+  {
+   "mot": "plus",
+   "debut": 2.36,
+   "fin": 2.56
+  },
+  {
+   "mot": "et",
+   "debut": 2.64,
+   "fin": 2.72
+  },
+  {
+   "mot": "gérez",
+   "debut": 2.8,
+   "fin": 3.12
+  },
+  {
+   "mot": "mieux",
+   "debut": 3.16,
+   "fin": 3.36
+  },
+  {
+   "mot": "votre",
+   "debut": 3.4,
+   "fin": 3.6
+  },
+  {
+   "mot": "business.",
+   "debut": 3.68,
+   "fin": 4.4
+  }
+ ]
+}

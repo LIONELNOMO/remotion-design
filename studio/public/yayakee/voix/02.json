@@ -1,0 +1,115 @@
+{
+ "texte": "[softly] Il est deux heures du matin. Dans mon lit parisien, je dors encore… sans savoir où cette nuit va me conduire.",
+ "mots": [
+  {
+   "mot": "[softly]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Il",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "est",
+   "debut": 0.24,
+   "fin": 0.32
+  },
+  {
+   "mot": "deux",
+   "debut": 0.4,
+   "fin": 0.56
+  },
+  {
+   "mot": "heures",
+   "debut": 0.64,
+   "fin": 0.8
+  },
+  {
+   "mot": "du",
+   "debut": 0.84,
+   "fin": 0.88
+  },
+  {
+   "mot": "matin.",
+   "debut": 0.96,
+   "fin": 1.8
+  },
+  {
+   "mot": "Dans",
+   "debut": 2.24,
+   "fin": 2.4
+  },
+  {
+   "mot": "mon",
+   "debut": 2.44,
+   "fin": 2.48
+  },
+  {
+   "mot": "lit",
+   "debut": 2.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "parisien,",
+   "debut": 2.8,
+   "fin": 3.6
+  },
+  {
+   "mot": "je",
+   "debut": 3.68,
+   "fin": 3.76
+  },
+  {
+   "mot": "dors",
+   "debut": 3.84,
+   "fin": 4
+  },
+  {
+   "mot": "encore…",
+   "debut": 4.08,
+   "fin": 5.04
+  },
+  {
+   "mot": "sans",
+   "debut": 5.12,
+   "fin": 5.28
+  },
+  {
+   "mot": "savoir",
+   "debut": 5.36,
+   "fin": 5.68
+  },
+  {
+   "mot": "où",
+   "debut": 5.84,
+   "fin": 6
+  },
+  {
+   "mot": "cette",
+   "debut": 6.04,
+   "fin": 6.24
+  },
+  {
+   "mot": "nuit",
+   "debut": 6.28,
+   "fin": 6.4
+  },
+  {
+   "mot": "va",
+   "debut": 6.48,
+   "fin": 6.56
+  },
+  {
+   "mot": "me",
+   "debut": 6.6,
+   "fin": 6.64
+  },
+  {
+   "mot": "conduire.",
+   "debut": 6.72,
+   "fin": 7.36
+  }
+ ]
+}

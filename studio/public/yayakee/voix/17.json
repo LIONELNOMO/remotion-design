@@ -1,0 +1,95 @@
+{
+ "texte": "[amazed] Je découvre des êtres, occupés à leurs tâches. Un marché spirituel semble exister, sous ces grands arbres.",
+ "mots": [
+  {
+   "mot": "[amazed]",
+   "debut": 0,
+   "fin": 0.128
+  },
+  {
+   "mot": "Je",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "découvre",
+   "debut": 0.32,
+   "fin": 0.72
+  },
+  {
+   "mot": "des",
+   "debut": 0.8,
+   "fin": 0.96
+  },
+  {
+   "mot": "êtres,",
+   "debut": 1.12,
+   "fin": 1.813
+  },
+  {
+   "mot": "occupés",
+   "debut": 1.947,
+   "fin": 2.12
+  },
+  {
+   "mot": "à",
+   "debut": 2.16,
+   "fin": 2.2
+  },
+  {
+   "mot": "leurs",
+   "debut": 2.24,
+   "fin": 2.48
+  },
+  {
+   "mot": "tâches.",
+   "debut": 2.52,
+   "fin": 3.653
+  },
+  {
+   "mot": "Un",
+   "debut": 3.707,
+   "fin": 3.76
+  },
+  {
+   "mot": "marché",
+   "debut": 3.8,
+   "fin": 4.08
+  },
+  {
+   "mot": "spirituel",
+   "debut": 4.32,
+   "fin": 4.72
+  },
+  {
+   "mot": "semble",
+   "debut": 4.8,
+   "fin": 5.04
+  },
+  {
+   "mot": "exister,",
+   "debut": 5.12,
+   "fin": 5.88
+  },
+  {
+   "mot": "sous",
+   "debut": 5.92,
+   "fin": 6
+  },
+  {
+   "mot": "ces",
+   "debut": 6.08,
+   "fin": 6.16
+  },
+  {
+   "mot": "grands",
+   "debut": 6.2,
+   "fin": 6.48
+  },
+  {
+   "mot": "arbres.",
+   "debut": 6.56,
+   "fin": 7.52
+  }
+ ]
+}

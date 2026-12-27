@@ -1,0 +1,16 @@
+# Découpage provisoire · ChatGPT Pro
+
+Les durées sont estimées d’après [VOIX.md](VOIX.md). Elles seront recalées sur la voix enregistrée. Les noms d’images renvoient à [ASSETS.md](ASSETS.md).
+
+| # | Secondes | Voix | Image | Geste | Son |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 0–4,2 | « Avec la version gratuite de ChatGPT, ton travail a l’air… médiocre ? » | Tout est gris. Chambre la nuit (D1) floue en fond. L’étudiant déçu (P1-A) à gauche. À droite, sa copie froissée (O1) avec un bloc de texte serré. Étiquette « GRATUIT ». Sur « médiocre », le feutre rouge (O3) écrit « Peut mieux faire » et souligne deux fautes. | Le feutre trace l’écriture | Ambiance étouffée, petit « bof » |
+| 2 | 4,2–7,8 | « Passe à ChatGPT Pro : deux mille francs CFA par mois seulement ! » | La ligne menthe traverse l’image de gauche à droite et laisse un fond bleu nuit. « ChatGPT Pro » s’écrit au centre avec un curseur. « 2 000 FCFA / mois » arrive d’un coup, surligné en jaune. | Balayage complet, puis l’écriture | Whoosh, clics de clavier, impact sur « deux mille » |
+| 3 | 7,8–10,4 | « Ton exposé ? Clair et bien construit. » | Retour à l’étudiant, encore gris. La ligne le traverse : P1-A devient P1-B, O1 devient O2 avec le titre « Exposé », trois intertitres et un passage surligné. Le feutre écrit « Excellent ! ». | Balayage de gauche à droite | Whoosh, tintement |
+| 4 | 10,4–13,2 | « Ton rapport de stage ? Propre et professionnel. » | La stagiaire perplexe (P2-A) à droite, la page à gauche. Balayage de droite à gauche : P2-B, puis une page « Rapport de stage » avec sommaire, tableau et graphique. | Balayage de droite à gauche | Whoosh, tintement |
+| 5 | 13,2–16,2 | « Ton CV ? Il donne enfin envie de t’appeler. » | Le chercheur d’emploi (P3-A) à gauche, téléphone muet. Balayage : il décroche (P3-B). Le CV devient propre, avec photo et rubriques. Une bulle « Appel entrant » apparaît. | Balayage de gauche à droite | Sonnerie de téléphone |
+| 6 | 16,2–19,0 | « Et ton commerce ? Des pubs qui font vendre. » | La commerçante qui s’ennuie (P4-A) à droite. Balayage : elle rit (P4-B). À gauche, une publicité carrée se compose, puis des bulles « Nouvelle commande » apparaissent l’une après l’autre. | Balayage de droite à gauche | Trois notifications |
+| — | 19,0–19,3 | Pause | L’image se vide sur le bleu nuit | | Musique retenue |
+| 7 | 19,3–22,2 | « Deux mille francs CFA par mois, c’est tout ! » | **Moment fort.** Les quatre personnages « après » en rang au bas de l’image. « 2 000 » en très grand au centre, surligné en jaune d’un trait de feutre. | Le surligneur passe sous le chiffre | Impact, accord |
+| 8 | 22,2–27,2 | « Écris-nous vite au 699… 598… 514. » | Main et téléphone (A2, repris de Netflix). Le numéro s’écrit groupe par groupe en même temps que la voix, à l’écran et dans le téléphone. Le message « Je veux ChatGPT Pro » part. | Le téléphone glisse depuis la droite | Frappe, son d’envoi |
+| 9 | 27,2–32,0 | « ChatGPT Pro : ton travail a enfin l’air pro ! » | Image de fin sur la feuille lisse (O2) : « ChatGPT Pro », « 2 000 FCFA / mois », « 699 598 514 » et la signature. La ligne menthe s’arrête et clignote à la fin du mot « pro ». Le tout reste lisible au moins 2,5 s. | Le curseur clignote | Accord final |

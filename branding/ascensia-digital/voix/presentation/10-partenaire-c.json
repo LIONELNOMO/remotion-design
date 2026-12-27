@@ -1,0 +1,45 @@
+{
+ "texte": "Un seul partenaire : de l’idée, jusqu’aux ventes.",
+ "mots": [
+  {
+   "mot": "Un",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "seul",
+   "debut": 0.24,
+   "fin": 0.48
+  },
+  {
+   "mot": "partenaire",
+   "debut": 0.6,
+   "fin": 1.52
+  },
+  {
+   "mot": ":",
+   "debut": 1.547,
+   "fin": 1.573
+  },
+  {
+   "mot": "de",
+   "debut": 1.6,
+   "fin": 1.68
+  },
+  {
+   "mot": "l’idée,",
+   "debut": 1.72,
+   "fin": 2.4
+  },
+  {
+   "mot": "jusqu’aux",
+   "debut": 2.48,
+   "fin": 2.8
+  },
+  {
+   "mot": "ventes.",
+   "debut": 2.88,
+   "fin": 3.68
+  }
+ ]
+}

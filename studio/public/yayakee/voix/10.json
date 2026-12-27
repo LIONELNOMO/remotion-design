@@ -1,0 +1,90 @@
+{
+ "texte": "[softly] À travers les arbres, je distingue des femmes… qui avancent lentement, toutes dans la même direction.",
+ "mots": [
+  {
+   "mot": "[softly]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "À",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "travers",
+   "debut": 0.24,
+   "fin": 0.56
+  },
+  {
+   "mot": "les",
+   "debut": 0.64,
+   "fin": 0.72
+  },
+  {
+   "mot": "arbres,",
+   "debut": 0.88,
+   "fin": 1.52
+  },
+  {
+   "mot": "je",
+   "debut": 1.6,
+   "fin": 1.68
+  },
+  {
+   "mot": "distingue",
+   "debut": 1.72,
+   "fin": 2.16
+  },
+  {
+   "mot": "des",
+   "debut": 2.24,
+   "fin": 2.32
+  },
+  {
+   "mot": "femmes…",
+   "debut": 2.4,
+   "fin": 3.36
+  },
+  {
+   "mot": "qui",
+   "debut": 3.44,
+   "fin": 3.52
+  },
+  {
+   "mot": "avancent",
+   "debut": 3.6,
+   "fin": 3.92
+  },
+  {
+   "mot": "lentement,",
+   "debut": 3.96,
+   "fin": 4.88
+  },
+  {
+   "mot": "toutes",
+   "debut": 4.92,
+   "fin": 5.12
+  },
+  {
+   "mot": "dans",
+   "debut": 5.16,
+   "fin": 5.28
+  },
+  {
+   "mot": "la",
+   "debut": 5.32,
+   "fin": 5.36
+  },
+  {
+   "mot": "même",
+   "debut": 5.44,
+   "fin": 5.6
+  },
+  {
+   "mot": "direction.",
+   "debut": 5.88,
+   "fin": 6.32
+  }
+ ]
+}

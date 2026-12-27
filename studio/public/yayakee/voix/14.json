@@ -1,0 +1,90 @@
+{
+ "texte": "[astonished] Ici, les dimensions n’ont plus de sens. Une simple mouche… est aussi grande qu’un éléphant !",
+ "mots": [
+  {
+   "mot": "[astonished]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Ici,",
+   "debut": 0.08,
+   "fin": 0.8
+  },
+  {
+   "mot": "les",
+   "debut": 0.88,
+   "fin": 0.96
+  },
+  {
+   "mot": "dimensions",
+   "debut": 1.2,
+   "fin": 1.44
+  },
+  {
+   "mot": "n’ont",
+   "debut": 1.48,
+   "fin": 1.68
+  },
+  {
+   "mot": "plus",
+   "debut": 1.76,
+   "fin": 1.84
+  },
+  {
+   "mot": "de",
+   "debut": 1.92,
+   "fin": 2
+  },
+  {
+   "mot": "sens.",
+   "debut": 2.04,
+   "fin": 2.88
+  },
+  {
+   "mot": "Une",
+   "debut": 3,
+   "fin": 3.12
+  },
+  {
+   "mot": "simple",
+   "debut": 3.32,
+   "fin": 3.52
+  },
+  {
+   "mot": "mouche…",
+   "debut": 3.6,
+   "fin": 4.24
+  },
+  {
+   "mot": "est",
+   "debut": 4.32,
+   "fin": 4.4
+  },
+  {
+   "mot": "aussi",
+   "debut": 4.48,
+   "fin": 4.64
+  },
+  {
+   "mot": "grande",
+   "debut": 4.72,
+   "fin": 4.96
+  },
+  {
+   "mot": "qu’un",
+   "debut": 5,
+   "fin": 5.2
+  },
+  {
+   "mot": "éléphant",
+   "debut": 5.32,
+   "fin": 5.68
+  },
+  {
+   "mot": "!",
+   "debut": 6.32,
+   "fin": 6.4
+  }
+ ]
+}

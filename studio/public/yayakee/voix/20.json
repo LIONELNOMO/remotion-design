@@ -1,0 +1,80 @@
+{
+ "texte": "[serious] La procession s’arrête… Autour de moi, les femmes se rassemblent, avec une gravité nouvelle.",
+ "mots": [
+  {
+   "mot": "[serious]",
+   "debut": 0,
+   "fin": 0.06
+  },
+  {
+   "mot": "La",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "procession",
+   "debut": 0.44,
+   "fin": 0.72
+  },
+  {
+   "mot": "s’arrête…",
+   "debut": 0.8,
+   "fin": 1.92
+  },
+  {
+   "mot": "Autour",
+   "debut": 2.04,
+   "fin": 2.24
+  },
+  {
+   "mot": "de",
+   "debut": 2.32,
+   "fin": 2.4
+  },
+  {
+   "mot": "moi,",
+   "debut": 2.44,
+   "fin": 2.96
+  },
+  {
+   "mot": "les",
+   "debut": 3.04,
+   "fin": 3.12
+  },
+  {
+   "mot": "femmes",
+   "debut": 3.16,
+   "fin": 3.36
+  },
+  {
+   "mot": "se",
+   "debut": 3.4,
+   "fin": 3.44
+  },
+  {
+   "mot": "rassemblent,",
+   "debut": 3.52,
+   "fin": 4.32
+  },
+  {
+   "mot": "avec",
+   "debut": 4.44,
+   "fin": 4.56
+  },
+  {
+   "mot": "une",
+   "debut": 4.64,
+   "fin": 4.72
+  },
+  {
+   "mot": "gravité",
+   "debut": 4.84,
+   "fin": 5.2
+  },
+  {
+   "mot": "nouvelle.",
+   "debut": 5.253,
+   "fin": 6.24
+  }
+ ]
+}

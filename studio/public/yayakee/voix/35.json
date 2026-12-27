@@ -1,0 +1,105 @@
+{
+ "texte": "[tenderly] Les ancêtres restent autour de moi. Ils veillent jusqu’à la dernière note… jusqu’à ce que le message soit enregistré.",
+ "mots": [
+  {
+   "mot": "[tenderly]",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "Les",
+   "debut": 0.16,
+   "fin": 0.32
+  },
+  {
+   "mot": "ancêtres",
+   "debut": 0.48,
+   "fin": 0.88
+  },
+  {
+   "mot": "restent",
+   "debut": 0.96,
+   "fin": 1.2
+  },
+  {
+   "mot": "autour",
+   "debut": 1.28,
+   "fin": 1.52
+  },
+  {
+   "mot": "de",
+   "debut": 1.6,
+   "fin": 1.68
+  },
+  {
+   "mot": "moi.",
+   "debut": 1.72,
+   "fin": 2.56
+  },
+  {
+   "mot": "Ils",
+   "debut": 2.6,
+   "fin": 2.8
+  },
+  {
+   "mot": "veillent",
+   "debut": 2.84,
+   "fin": 3.04
+  },
+  {
+   "mot": "jusqu’à",
+   "debut": 3.12,
+   "fin": 3.36
+  },
+  {
+   "mot": "la",
+   "debut": 3.44,
+   "fin": 3.52
+  },
+  {
+   "mot": "dernière",
+   "debut": 3.6,
+   "fin": 4
+  },
+  {
+   "mot": "note…",
+   "debut": 4.08,
+   "fin": 4.96
+  },
+  {
+   "mot": "jusqu’à",
+   "debut": 5.04,
+   "fin": 5.36
+  },
+  {
+   "mot": "ce",
+   "debut": 5.4,
+   "fin": 5.44
+  },
+  {
+   "mot": "que",
+   "debut": 5.48,
+   "fin": 5.52
+  },
+  {
+   "mot": "le",
+   "debut": 5.56,
+   "fin": 5.6
+  },
+  {
+   "mot": "message",
+   "debut": 5.68,
+   "fin": 6.08
+  },
+  {
+   "mot": "soit",
+   "debut": 6.12,
+   "fin": 6.32
+  },
+  {
+   "mot": "enregistré.",
+   "debut": 6.36,
+   "fin": 7.6
+  }
+ ]
+}

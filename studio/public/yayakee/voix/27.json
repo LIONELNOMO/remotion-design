@@ -1,0 +1,115 @@
+{
+ "texte": "[breathless] Je me réveille brutalement ! Il est quatre heures du matin. [exhausted] Je me sens épuisée… comme après un long voyage.",
+ "mots": [
+  {
+   "mot": "[breathless]",
+   "debut": 0,
+   "fin": 0.067
+  },
+  {
+   "mot": "Je",
+   "debut": 0.08,
+   "fin": 0.12
+  },
+  {
+   "mot": "me",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "réveille",
+   "debut": 0.32,
+   "fin": 0.56
+  },
+  {
+   "mot": "brutalement",
+   "debut": 0.64,
+   "fin": 1.2
+  },
+  {
+   "mot": "!",
+   "debut": 1.76,
+   "fin": 1.8
+  },
+  {
+   "mot": "Il",
+   "debut": 1.84,
+   "fin": 1.88
+  },
+  {
+   "mot": "est",
+   "debut": 1.92,
+   "fin": 2
+  },
+  {
+   "mot": "quatre",
+   "debut": 2.08,
+   "fin": 2.24
+  },
+  {
+   "mot": "heures",
+   "debut": 2.28,
+   "fin": 2.4
+  },
+  {
+   "mot": "du",
+   "debut": 2.44,
+   "fin": 2.48
+  },
+  {
+   "mot": "matin.",
+   "debut": 2.56,
+   "fin": 3.52
+  },
+  {
+   "mot": "[exhausted]",
+   "debut": 3.531,
+   "fin": 3.589
+  },
+  {
+   "mot": "Je",
+   "debut": 3.6,
+   "fin": 3.64
+  },
+  {
+   "mot": "me",
+   "debut": 3.68,
+   "fin": 3.76
+  },
+  {
+   "mot": "sens",
+   "debut": 3.84,
+   "fin": 4.08
+  },
+  {
+   "mot": "épuisée…",
+   "debut": 4.24,
+   "fin": 5.387
+  },
+  {
+   "mot": "comme",
+   "debut": 5.413,
+   "fin": 5.52
+  },
+  {
+   "mot": "après",
+   "debut": 5.68,
+   "fin": 5.84
+  },
+  {
+   "mot": "un",
+   "debut": 5.92,
+   "fin": 6
+  },
+  {
+   "mot": "long",
+   "debut": 6.08,
+   "fin": 6.16
+  },
+  {
+   "mot": "voyage.",
+   "debut": 6.32,
+   "fin": 7.44
+  }
+ ]
+}

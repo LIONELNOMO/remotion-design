@@ -1,0 +1,90 @@
+{
+ "texte": "On remplace le cahier par un logiciel fait pour vous. Stock, ventes, bénéfices : tout est là.",
+ "mots": [
+  {
+   "mot": "On",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "remplace",
+   "debut": 0.16,
+   "fin": 0.56
+  },
+  {
+   "mot": "le",
+   "debut": 0.64,
+   "fin": 0.72
+  },
+  {
+   "mot": "cahier",
+   "debut": 0.76,
+   "fin": 1.12
+  },
+  {
+   "mot": "par",
+   "debut": 1.2,
+   "fin": 1.28
+  },
+  {
+   "mot": "un",
+   "debut": 1.36,
+   "fin": 1.44
+  },
+  {
+   "mot": "logiciel",
+   "debut": 1.56,
+   "fin": 2.08
+  },
+  {
+   "mot": "fait",
+   "debut": 2.16,
+   "fin": 2.32
+  },
+  {
+   "mot": "pour",
+   "debut": 2.4,
+   "fin": 2.56
+  },
+  {
+   "mot": "vous.",
+   "debut": 2.64,
+   "fin": 3.24
+  },
+  {
+   "mot": "Stock,",
+   "debut": 3.28,
+   "fin": 3.92
+  },
+  {
+   "mot": "ventes,",
+   "debut": 4,
+   "fin": 4.507
+  },
+  {
+   "mot": "bénéfices",
+   "debut": 4.533,
+   "fin": 5.36
+  },
+  {
+   "mot": ":",
+   "debut": 5.4,
+   "fin": 5.44
+  },
+  {
+   "mot": "tout",
+   "debut": 5.48,
+   "fin": 5.52
+  },
+  {
+   "mot": "est",
+   "debut": 5.6,
+   "fin": 5.68
+  },
+  {
+   "mot": "là.",
+   "debut": 5.96,
+   "fin": 6.32
+  }
+ ]
+}

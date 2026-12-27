@@ -1,0 +1,110 @@
+{
+ "texte": "[in awe] Tout est gigantesque. Les arbres, les racines, les herbes… Je traverse un monde ancien, que je ne connais pas.",
+ "mots": [
+  {
+   "mot": "[in",
+   "debut": 0,
+   "fin": 0.016
+  },
+  {
+   "mot": "awe]",
+   "debut": 0.032,
+   "fin": 0.064
+  },
+  {
+   "mot": "Tout",
+   "debut": 0.08,
+   "fin": 0.32
+  },
+  {
+   "mot": "est",
+   "debut": 0.44,
+   "fin": 0.56
+  },
+  {
+   "mot": "gigantesque.",
+   "debut": 0.64,
+   "fin": 2
+  },
+  {
+   "mot": "Les",
+   "debut": 2.12,
+   "fin": 2.24
+  },
+  {
+   "mot": "arbres,",
+   "debut": 2.4,
+   "fin": 2.88
+  },
+  {
+   "mot": "les",
+   "debut": 2.92,
+   "fin": 2.96
+  },
+  {
+   "mot": "racines,",
+   "debut": 3.04,
+   "fin": 3.84
+  },
+  {
+   "mot": "les",
+   "debut": 3.96,
+   "fin": 4.08
+  },
+  {
+   "mot": "herbes…",
+   "debut": 4.2,
+   "fin": 5.2
+  },
+  {
+   "mot": "Je",
+   "debut": 5.28,
+   "fin": 5.36
+  },
+  {
+   "mot": "traverse",
+   "debut": 5.44,
+   "fin": 5.84
+  },
+  {
+   "mot": "un",
+   "debut": 5.88,
+   "fin": 5.92
+  },
+  {
+   "mot": "monde",
+   "debut": 6,
+   "fin": 6.24
+  },
+  {
+   "mot": "ancien,",
+   "debut": 6.4,
+   "fin": 7.04
+  },
+  {
+   "mot": "que",
+   "debut": 7.08,
+   "fin": 7.12
+  },
+  {
+   "mot": "je",
+   "debut": 7.16,
+   "fin": 7.2
+  },
+  {
+   "mot": "ne",
+   "debut": 7.28,
+   "fin": 7.36
+  },
+  {
+   "mot": "connais",
+   "debut": 7.44,
+   "fin": 7.68
+  },
+  {
+   "mot": "pas.",
+   "debut": 7.76,
+   "fin": 8.56
+  }
+ ]
+}

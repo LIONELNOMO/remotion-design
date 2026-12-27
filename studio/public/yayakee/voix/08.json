@@ -1,0 +1,85 @@
+{
+ "texte": "[in awe] Là-dessous, le petit bunker blanc paraît minuscule. Autour de lui s’étend une forêt… démesurée.",
+ "mots": [
+  {
+   "mot": "[in",
+   "debut": 0,
+   "fin": 0.032
+  },
+  {
+   "mot": "awe]",
+   "debut": 0.064,
+   "fin": 0.128
+  },
+  {
+   "mot": "Là-dessous,",
+   "debut": 0.16,
+   "fin": 1.12
+  },
+  {
+   "mot": "le",
+   "debut": 1.2,
+   "fin": 1.28
+  },
+  {
+   "mot": "petit",
+   "debut": 1.36,
+   "fin": 1.52
+  },
+  {
+   "mot": "bunker",
+   "debut": 1.6,
+   "fin": 2
+  },
+  {
+   "mot": "blanc",
+   "debut": 2.04,
+   "fin": 2.24
+  },
+  {
+   "mot": "paraît",
+   "debut": 2.32,
+   "fin": 2.72
+  },
+  {
+   "mot": "minuscule.",
+   "debut": 2.8,
+   "fin": 4.08
+  },
+  {
+   "mot": "Autour",
+   "debut": 4.16,
+   "fin": 4.4
+  },
+  {
+   "mot": "de",
+   "debut": 4.44,
+   "fin": 4.48
+  },
+  {
+   "mot": "lui",
+   "debut": 4.52,
+   "fin": 4.72
+  },
+  {
+   "mot": "s’étend",
+   "debut": 4.76,
+   "fin": 5.04
+  },
+  {
+   "mot": "une",
+   "debut": 5.16,
+   "fin": 5.28
+  },
+  {
+   "mot": "forêt…",
+   "debut": 5.4,
+   "fin": 6.16
+  },
+  {
+   "mot": "démesurée.",
+   "debut": 6.28,
+   "fin": 7.44
+  }
+ ]
+}

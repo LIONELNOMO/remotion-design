@@ -1,0 +1,35 @@
+{
+ "texte": "Ascensia Digital. Faites monter votre business.",
+ "mots": [
+  {
+   "mot": "Ascensia",
+   "debut": 0,
+   "fin": 0.56
+  },
+  {
+   "mot": "Digital.",
+   "debut": 0.64,
+   "fin": 1.64
+  },
+  {
+   "mot": "Faites",
+   "debut": 1.68,
+   "fin": 1.92
+  },
+  {
+   "mot": "monter",
+   "debut": 2,
+   "fin": 2.24
+  },
+  {
+   "mot": "votre",
+   "debut": 2.28,
+   "fin": 2.48
+  },
+  {
+   "mot": "business.",
+   "debut": 2.56,
+   "fin": 3.52
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "texte": "[whispers] Certaines présences ont des formes indescriptibles. D’autres se confondent, peut-être, avec les arbres et les animaux.",
+ "mots": [
+  {
+   "mot": "[whispers]",
+   "debut": 0,
+   "fin": 0.192
+  },
+  {
+   "mot": "Certaines",
+   "debut": 0.24,
+   "fin": 0.64
+  },
+  {
+   "mot": "présences",
+   "debut": 0.76,
+   "fin": 1.12
+  },
+  {
+   "mot": "ont",
+   "debut": 1.2,
+   "fin": 1.28
+  },
+  {
+   "mot": "des",
+   "debut": 1.36,
+   "fin": 1.44
+  },
+  {
+   "mot": "formes",
+   "debut": 1.56,
+   "fin": 1.84
+  },
+  {
+   "mot": "indescriptibles.",
+   "debut": 1.96,
+   "fin": 3.52
+  },
+  {
+   "mot": "D’autres",
+   "debut": 3.56,
+   "fin": 3.84
+  },
+  {
+   "mot": "se",
+   "debut": 3.92,
+   "fin": 4
+  },
+  {
+   "mot": "confondent,",
+   "debut": 4.08,
+   "fin": 4.8
+  },
+  {
+   "mot": "peut-être,",
+   "debut": 4.84,
+   "fin": 5.6
+  },
+  {
+   "mot": "avec",
+   "debut": 5.72,
+   "fin": 5.84
+  },
+  {
+   "mot": "les",
+   "debut": 5.92,
+   "fin": 6.08
+  },
+  {
+   "mot": "arbres",
+   "debut": 6.16,
+   "fin": 6.4
+  },
+  {
+   "mot": "et",
+   "debut": 6.427,
+   "fin": 6.453
+  },
+  {
+   "mot": "les",
+   "debut": 6.48,
+   "fin": 6.56
+  },
+  {
+   "mot": "animaux.",
+   "debut": 6.64,
+   "fin": 7.6
+  }
+ ]
+}

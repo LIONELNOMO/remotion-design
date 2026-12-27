@@ -1,0 +1,100 @@
+{
+ "texte": "[softly] La mélodie s’éloigne… Pourtant, elle reste inscrite au plus profond de moi. Comme si je devais la retenir.",
+ "mots": [
+  {
+   "mot": "[softly]",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "La",
+   "debut": 0.16,
+   "fin": 0.24
+  },
+  {
+   "mot": "mélodie",
+   "debut": 0.28,
+   "fin": 0.64
+  },
+  {
+   "mot": "s’éloigne…",
+   "debut": 0.72,
+   "fin": 2.08
+  },
+  {
+   "mot": "Pourtant,",
+   "debut": 2.12,
+   "fin": 2.96
+  },
+  {
+   "mot": "elle",
+   "debut": 3.04,
+   "fin": 3.12
+  },
+  {
+   "mot": "reste",
+   "debut": 3.24,
+   "fin": 3.36
+  },
+  {
+   "mot": "inscrite",
+   "debut": 3.44,
+   "fin": 3.76
+  },
+  {
+   "mot": "au",
+   "debut": 3.8,
+   "fin": 3.84
+  },
+  {
+   "mot": "plus",
+   "debut": 3.92,
+   "fin": 4.08
+  },
+  {
+   "mot": "profond",
+   "debut": 4.24,
+   "fin": 4.48
+  },
+  {
+   "mot": "de",
+   "debut": 4.56,
+   "fin": 4.64
+  },
+  {
+   "mot": "moi.",
+   "debut": 4.72,
+   "fin": 5.52
+  },
+  {
+   "mot": "Comme",
+   "debut": 5.6,
+   "fin": 5.72
+  },
+  {
+   "mot": "si",
+   "debut": 5.76,
+   "fin": 5.84
+  },
+  {
+   "mot": "je",
+   "debut": 5.92,
+   "fin": 6
+  },
+  {
+   "mot": "devais",
+   "debut": 6.08,
+   "fin": 6.24
+  },
+  {
+   "mot": "la",
+   "debut": 6.28,
+   "fin": 6.32
+  },
+  {
+   "mot": "retenir.",
+   "debut": 6.48,
+   "fin": 7.04
+  }
+ ]
+}

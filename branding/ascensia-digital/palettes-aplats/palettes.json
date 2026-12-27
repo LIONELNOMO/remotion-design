@@ -1,0 +1,74 @@
+[
+  {
+    "numero": 1,
+    "nom": "Soleil corail",
+    "principal": "#54291F",
+    "accent": "#F16A42"
+  },
+  {
+    "numero": 2,
+    "nom": "Terre cuite",
+    "principal": "#38251F",
+    "accent": "#C75C3C"
+  },
+  {
+    "numero": 3,
+    "nom": "Rose bordeaux",
+    "principal": "#512237",
+    "accent": "#F16B4E"
+  },
+  {
+    "numero": 4,
+    "nom": "Or cacao",
+    "principal": "#3D2A20",
+    "accent": "#D99830"
+  },
+  {
+    "numero": 5,
+    "nom": "Prune rose",
+    "principal": "#48234F",
+    "accent": "#E55D9B"
+  },
+  {
+    "numero": 6,
+    "nom": "Violet lilas",
+    "principal": "#342364",
+    "accent": "#9665DA"
+  },
+  {
+    "numero": 7,
+    "nom": "Bleu cobalt",
+    "principal": "#163578",
+    "accent": "#3379EC"
+  },
+  {
+    "numero": 8,
+    "nom": "Lagon",
+    "principal": "#103C52",
+    "accent": "#12B7A4"
+  },
+  {
+    "numero": 9,
+    "nom": "Forêt lime",
+    "principal": "#194A36",
+    "accent": "#83B832"
+  },
+  {
+    "numero": 10,
+    "nom": "Sauge cuivre",
+    "principal": "#294A42",
+    "accent": "#C67848"
+  },
+  {
+    "numero": 11,
+    "nom": "Marine or",
+    "principal": "#172E50",
+    "accent": "#E0A638"
+  },
+  {
+    "numero": 12,
+    "nom": "Graphite rouge",
+    "principal": "#272C36",
+    "accent": "#D84638"
+  }
+]

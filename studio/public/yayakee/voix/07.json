@@ -1,0 +1,100 @@
+{
+ "texte": "[in awe] Mon esprit semble s’élever, comme un drone. Il quitte cette pièce… et regarde la forêt d’en haut.",
+ "mots": [
+  {
+   "mot": "[in",
+   "debut": 0,
+   "fin": 0.016
+  },
+  {
+   "mot": "awe]",
+   "debut": 0.032,
+   "fin": 0.064
+  },
+  {
+   "mot": "Mon",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "esprit",
+   "debut": 0.32,
+   "fin": 0.64
+  },
+  {
+   "mot": "semble",
+   "debut": 0.72,
+   "fin": 1.04
+  },
+  {
+   "mot": "s’élever,",
+   "debut": 1.12,
+   "fin": 1.947
+  },
+  {
+   "mot": "comme",
+   "debut": 1.973,
+   "fin": 2.08
+  },
+  {
+   "mot": "un",
+   "debut": 2.16,
+   "fin": 2.24
+  },
+  {
+   "mot": "drone.",
+   "debut": 2.36,
+   "fin": 3.24
+  },
+  {
+   "mot": "Il",
+   "debut": 3.28,
+   "fin": 3.44
+  },
+  {
+   "mot": "quitte",
+   "debut": 3.52,
+   "fin": 3.68
+  },
+  {
+   "mot": "cette",
+   "debut": 3.76,
+   "fin": 3.92
+  },
+  {
+   "mot": "pièce…",
+   "debut": 4,
+   "fin": 4.76
+  },
+  {
+   "mot": "et",
+   "debut": 4.8,
+   "fin": 4.88
+  },
+  {
+   "mot": "regarde",
+   "debut": 5.04,
+   "fin": 5.28
+  },
+  {
+   "mot": "la",
+   "debut": 5.36,
+   "fin": 5.52
+  },
+  {
+   "mot": "forêt",
+   "debut": 5.6,
+   "fin": 5.76
+  },
+  {
+   "mot": "d’en",
+   "debut": 5.84,
+   "fin": 6
+  },
+  {
+   "mot": "haut.",
+   "debut": 6.293,
+   "fin": 6.96
+  }
+ ]
+}

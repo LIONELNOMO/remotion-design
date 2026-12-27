@@ -1,0 +1,75 @@
+{
+ "texte": "[solemn] Les profondeurs de l’Est du Cameroun… sont le socle… du pouvoir du Cameroun.",
+ "mots": [
+  {
+   "mot": "[solemn]",
+   "debut": 0,
+   "fin": 0.067
+  },
+  {
+   "mot": "Les",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "profondeurs",
+   "debut": 0.32,
+   "fin": 0.96
+  },
+  {
+   "mot": "de",
+   "debut": 1.04,
+   "fin": 1.12
+  },
+  {
+   "mot": "l’Est",
+   "debut": 1.16,
+   "fin": 1.44
+  },
+  {
+   "mot": "du",
+   "debut": 1.52,
+   "fin": 1.6
+  },
+  {
+   "mot": "Cameroun…",
+   "debut": 1.68,
+   "fin": 2.56
+  },
+  {
+   "mot": "sont",
+   "debut": 2.88,
+   "fin": 3.04
+  },
+  {
+   "mot": "le",
+   "debut": 3.12,
+   "fin": 3.2
+  },
+  {
+   "mot": "socle…",
+   "debut": 3.28,
+   "fin": 4.08
+  },
+  {
+   "mot": "du",
+   "debut": 4.12,
+   "fin": 4.16
+  },
+  {
+   "mot": "pouvoir",
+   "debut": 4.24,
+   "fin": 4.72
+  },
+  {
+   "mot": "du",
+   "debut": 4.8,
+   "fin": 4.88
+  },
+  {
+   "mot": "Cameroun.",
+   "debut": 4.96,
+   "fin": 5.68
+  }
+ ]
+}

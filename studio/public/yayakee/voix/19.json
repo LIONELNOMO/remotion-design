@@ -1,0 +1,90 @@
+{
+ "texte": "[tenderly] Dans cette vision, ils nous voient, nous guident, nous protègent, peut-être. Ils semblent connaître notre chemin.",
+ "mots": [
+  {
+   "mot": "[tenderly]",
+   "debut": 0,
+   "fin": 0.08
+  },
+  {
+   "mot": "Dans",
+   "debut": 0.2,
+   "fin": 0.32
+  },
+  {
+   "mot": "cette",
+   "debut": 0.373,
+   "fin": 0.48
+  },
+  {
+   "mot": "vision,",
+   "debut": 0.72,
+   "fin": 1.44
+  },
+  {
+   "mot": "ils",
+   "debut": 1.52,
+   "fin": 1.6
+  },
+  {
+   "mot": "nous",
+   "debut": 1.64,
+   "fin": 1.76
+  },
+  {
+   "mot": "voient,",
+   "debut": 1.84,
+   "fin": 2.48
+  },
+  {
+   "mot": "nous",
+   "debut": 2.56,
+   "fin": 2.72
+  },
+  {
+   "mot": "guident,",
+   "debut": 2.76,
+   "fin": 3.44
+  },
+  {
+   "mot": "nous",
+   "debut": 3.493,
+   "fin": 3.6
+  },
+  {
+   "mot": "protègent,",
+   "debut": 3.76,
+   "fin": 4.32
+  },
+  {
+   "mot": "peut-être.",
+   "debut": 4.36,
+   "fin": 5.52
+  },
+  {
+   "mot": "Ils",
+   "debut": 5.573,
+   "fin": 5.68
+  },
+  {
+   "mot": "semblent",
+   "debut": 5.8,
+   "fin": 6.08
+  },
+  {
+   "mot": "connaître",
+   "debut": 6.16,
+   "fin": 6.48
+  },
+  {
+   "mot": "notre",
+   "debut": 6.56,
+   "fin": 6.72
+  },
+  {
+   "mot": "chemin.",
+   "debut": 6.8,
+   "fin": 7.28
+  }
+ ]
+}

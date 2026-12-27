@@ -1,0 +1,85 @@
+{
+ "texte": "[calm] Les Aya-a restent près de moi. Leur présence est ferme, silencieuse. Elles semblent me garder.",
+ "mots": [
+  {
+   "mot": "[calm]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Les",
+   "debut": 0.08,
+   "fin": 0.24
+  },
+  {
+   "mot": "Aya-a",
+   "debut": 0.32,
+   "fin": 0.8
+  },
+  {
+   "mot": "restent",
+   "debut": 0.92,
+   "fin": 1.2
+  },
+  {
+   "mot": "près",
+   "debut": 1.24,
+   "fin": 1.36
+  },
+  {
+   "mot": "de",
+   "debut": 1.44,
+   "fin": 1.52
+  },
+  {
+   "mot": "moi.",
+   "debut": 1.56,
+   "fin": 2.24
+  },
+  {
+   "mot": "Leur",
+   "debut": 2.28,
+   "fin": 2.4
+  },
+  {
+   "mot": "présence",
+   "debut": 2.48,
+   "fin": 2.88
+  },
+  {
+   "mot": "est",
+   "debut": 2.96,
+   "fin": 3.04
+  },
+  {
+   "mot": "ferme,",
+   "debut": 3.16,
+   "fin": 3.76
+  },
+  {
+   "mot": "silencieuse.",
+   "debut": 3.84,
+   "fin": 4.96
+  },
+  {
+   "mot": "Elles",
+   "debut": 5,
+   "fin": 5.12
+  },
+  {
+   "mot": "semblent",
+   "debut": 5.2,
+   "fin": 5.52
+  },
+  {
+   "mot": "me",
+   "debut": 5.56,
+   "fin": 5.6
+  },
+  {
+   "mot": "garder.",
+   "debut": 5.68,
+   "fin": 6.56
+  }
+ ]
+}

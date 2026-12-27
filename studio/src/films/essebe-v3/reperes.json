@@ -1,0 +1,686 @@
+{
+ "fps": 30,
+ "duree": 1050,
+ "voix": {
+  "fichier": "voix-jessica.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 26.96,
+    "film": 83
+   },
+   {
+    "de": 26.96,
+    "a": 30.2,
+    "film": 904
+   }
+  ]
+ },
+ "T": {
+  "colonne": [
+   0,
+   42
+  ],
+  "goutte": [
+   42,
+   75
+  ],
+  "onde": [
+   75,
+   156
+  ],
+  "comptoir": [
+   156,
+   229
+  ],
+  "remplir": [
+   229,
+   312
+  ],
+  "sac": [
+   312,
+   330
+  ],
+  "serum": [
+   318,
+   359
+  ],
+  "creme": [
+   359,
+   404
+  ],
+  "lotion": [
+   404,
+   434
+  ],
+  "gommage": [
+   434,
+   462
+  ],
+  "mousse": [
+   462,
+   491
+  ],
+  "nettoyage": [
+   491,
+   524
+  ],
+  "serumPeau": [
+   524,
+   570
+  ],
+  "cremeMains": [
+   570,
+   601
+  ],
+  "lotionCorps": [
+   601,
+   644
+  ],
+  "rayonne": [
+   644,
+   698
+  ],
+  "pilier": [
+   698,
+   722
+  ],
+  "gamme": [
+   722,
+   756
+  ],
+  "remise": [
+   756,
+   841
+  ],
+  "sourire": [
+   841,
+   888
+  ],
+  "fin": [
+   888,
+   1050
+  ]
+ },
+ "mots": [
+  {
+   "w": "Essebe.",
+   "phrase": 0,
+   "t": 0.291,
+   "f": 92
+  },
+  {
+   "w": "Advanced",
+   "phrase": 0,
+   "t": 1.151,
+   "f": 118
+  },
+  {
+   "w": "Cosmetics.",
+   "phrase": 0,
+   "t": 1.651,
+   "f": 133
+  },
+  {
+   "w": "Retrouvez-nous",
+   "phrase": 1,
+   "t": 2.892,
+   "f": 170
+  },
+  {
+   "w": "au",
+   "phrase": 1,
+   "t": 3.492,
+   "f": 188
+  },
+  {
+   "w": "stand",
+   "phrase": 1,
+   "t": 3.592,
+   "f": 191
+  },
+  {
+   "w": "Essebe.",
+   "phrase": 1,
+   "t": 4.052,
+   "f": 205
+  },
+  {
+   "w": "Nos",
+   "phrase": 2,
+   "t": 4.912,
+   "f": 230
+  },
+  {
+   "w": "conseillères",
+   "phrase": 2,
+   "t": 5.052,
+   "f": 235
+  },
+  {
+   "w": "vous",
+   "phrase": 2,
+   "t": 5.572,
+   "f": 250
+  },
+  {
+   "w": "accueillent",
+   "phrase": 2,
+   "t": 5.732,
+   "f": 255
+  },
+  {
+   "w": "et",
+   "phrase": 3,
+   "t": 6.332,
+   "f": 273
+  },
+  {
+   "w": "composent",
+   "phrase": 3,
+   "t": 6.533,
+   "f": 279
+  },
+  {
+   "w": "votre",
+   "phrase": 3,
+   "t": 7.013,
+   "f": 293
+  },
+  {
+   "w": "sélection.",
+   "phrase": 3,
+   "t": 7.273,
+   "f": 301
+  },
+  {
+   "w": "Des",
+   "phrase": 4,
+   "t": 8.173,
+   "f": 328
+  },
+  {
+   "w": "sérums,",
+   "phrase": 4,
+   "t": 8.313,
+   "f": 332
+  },
+  {
+   "w": "des",
+   "phrase": 5,
+   "t": 9.213,
+   "f": 359
+  },
+  {
+   "w": "crèmes",
+   "phrase": 5,
+   "t": 9.353,
+   "f": 364
+  },
+  {
+   "w": "et",
+   "phrase": 5,
+   "t": 9.693,
+   "f": 374
+  },
+  {
+   "w": "des",
+   "phrase": 5,
+   "t": 9.773,
+   "f": 376
+  },
+  {
+   "w": "masques,",
+   "phrase": 5,
+   "t": 9.913,
+   "f": 380
+  },
+  {
+   "w": "des",
+   "phrase": 6,
+   "t": 10.693,
+   "f": 404
+  },
+  {
+   "w": "lotions,",
+   "phrase": 6,
+   "t": 10.854,
+   "f": 409
+  },
+  {
+   "w": "des",
+   "phrase": 7,
+   "t": 11.694,
+   "f": 434
+  },
+  {
+   "w": "savons",
+   "phrase": 7,
+   "t": 11.894,
+   "f": 440
+  },
+  {
+   "w": "et",
+   "phrase": 7,
+   "t": 12.434,
+   "f": 456
+  },
+  {
+   "w": "des",
+   "phrase": 7,
+   "t": 12.574,
+   "f": 460
+  },
+  {
+   "w": "gommages.",
+   "phrase": 7,
+   "t": 12.694,
+   "f": 464
+  },
+  {
+   "w": "Nettoyez,",
+   "phrase": 8,
+   "t": 13.614,
+   "f": 491
+  },
+  {
+   "w": "appliquez",
+   "phrase": 9,
+   "t": 14.694,
+   "f": 524
+  },
+  {
+   "w": "votre",
+   "phrase": 9,
+   "t": 15.135,
+   "f": 537
+  },
+  {
+   "w": "sérum,",
+   "phrase": 9,
+   "t": 15.395,
+   "f": 545
+  },
+  {
+   "w": "hydratez,",
+   "phrase": 10,
+   "t": 16.215,
+   "f": 569
+  },
+  {
+   "w": "visage",
+   "phrase": 11,
+   "t": 17.275,
+   "f": 601
+  },
+  {
+   "w": "et",
+   "phrase": 11,
+   "t": 17.935,
+   "f": 621
+  },
+  {
+   "w": "corps,",
+   "phrase": 11,
+   "t": 18.095,
+   "f": 626
+  },
+  {
+   "w": "pour",
+   "phrase": 12,
+   "t": 18.695,
+   "f": 644
+  },
+  {
+   "w": "une",
+   "phrase": 12,
+   "t": 18.895,
+   "f": 650
+  },
+  {
+   "w": "peau",
+   "phrase": 12,
+   "t": 19.075,
+   "f": 655
+  },
+  {
+   "w": "qui",
+   "phrase": 12,
+   "t": 19.336,
+   "f": 663
+  },
+  {
+   "w": "rayonne.",
+   "phrase": 12,
+   "t": 19.596,
+   "f": 671
+  },
+  {
+   "w": "Toute",
+   "phrase": 13,
+   "t": 20.496,
+   "f": 698
+  },
+  {
+   "w": "la",
+   "phrase": 13,
+   "t": 20.736,
+   "f": 705
+  },
+  {
+   "w": "gamme",
+   "phrase": 13,
+   "t": 20.856,
+   "f": 709
+  },
+  {
+   "w": "vous",
+   "phrase": 13,
+   "t": 21.156,
+   "f": 718
+  },
+  {
+   "w": "attend",
+   "phrase": 13,
+   "t": 21.316,
+   "f": 722
+  },
+  {
+   "w": "au",
+   "phrase": 13,
+   "t": 21.596,
+   "f": 731
+  },
+  {
+   "w": "stand.",
+   "phrase": 13,
+   "t": 21.656,
+   "f": 733
+  },
+  {
+   "w": "Vous",
+   "phrase": 14,
+   "t": 22.436,
+   "f": 756
+  },
+  {
+   "w": "repartez",
+   "phrase": 14,
+   "t": 22.596,
+   "f": 761
+  },
+  {
+   "w": "avec",
+   "phrase": 14,
+   "t": 23.016,
+   "f": 773
+  },
+  {
+   "w": "vos",
+   "phrase": 14,
+   "t": 23.256,
+   "f": 781
+  },
+  {
+   "w": "soins,",
+   "phrase": 14,
+   "t": 23.436,
+   "f": 786
+  },
+  {
+   "w": "et",
+   "phrase": 15,
+   "t": 23.997,
+   "f": 803
+  },
+  {
+   "w": "nos",
+   "phrase": 15,
+   "t": 24.177,
+   "f": 808
+  },
+  {
+   "w": "conseils.",
+   "phrase": 15,
+   "t": 24.317,
+   "f": 813
+  },
+  {
+   "w": "Venez",
+   "phrase": 16,
+   "t": 25.257,
+   "f": 841
+  },
+  {
+   "w": "découvrir",
+   "phrase": 16,
+   "t": 25.537,
+   "f": 849
+  },
+  {
+   "w": "Essebe.",
+   "phrase": 16,
+   "t": 26.057,
+   "f": 865
+  },
+  {
+   "w": "Écrivez-nous",
+   "phrase": 17,
+   "t": 26.977,
+   "f": 905
+  },
+  {
+   "w": "sur",
+   "phrase": 17,
+   "t": 27.537,
+   "f": 921
+  },
+  {
+   "w": "WhatsApp",
+   "phrase": 17,
+   "t": 27.677,
+   "f": 926
+  },
+  {
+   "w": "pour",
+   "phrase": 17,
+   "t": 28.278,
+   "f": 944
+  },
+  {
+   "w": "connaître",
+   "phrase": 17,
+   "t": 28.478,
+   "f": 950
+  },
+  {
+   "w": "les",
+   "phrase": 17,
+   "t": 28.898,
+   "f": 962
+  },
+  {
+   "w": "produits",
+   "phrase": 17,
+   "t": 28.998,
+   "f": 965
+  },
+  {
+   "w": "disponibles.",
+   "phrase": 17,
+   "t": 29.358,
+   "f": 976
+  }
+ ],
+ "sousTitres": [
+  {
+   "text": "Retrouvez-nous au stand Essebe.",
+   "from": 168,
+   "times": [
+    2,
+    20,
+    23,
+    37
+   ],
+   "to": 228
+  },
+  {
+   "text": "Nos conseillères vous accueillent",
+   "from": 228,
+   "times": [
+    2,
+    7,
+    22,
+    27
+   ],
+   "to": 271
+  },
+  {
+   "text": "et composent votre sélection.",
+   "from": 271,
+   "times": [
+    2,
+    8,
+    22,
+    30
+   ],
+   "to": 326
+  },
+  {
+   "text": "Des sérums,",
+   "from": 326,
+   "times": [
+    2,
+    6
+   ],
+   "to": 357
+  },
+  {
+   "text": "des crèmes et des masques,",
+   "from": 357,
+   "times": [
+    2,
+    7,
+    17,
+    19,
+    23
+   ],
+   "to": 402
+  },
+  {
+   "text": "des lotions,",
+   "from": 402,
+   "times": [
+    2,
+    7
+   ],
+   "to": 432
+  },
+  {
+   "text": "des savons et des gommages.",
+   "from": 432,
+   "times": [
+    2,
+    8,
+    24,
+    28,
+    32
+   ],
+   "to": 489
+  },
+  {
+   "text": "Nettoyez,",
+   "from": 489,
+   "times": [
+    2
+   ],
+   "to": 522
+  },
+  {
+   "text": "appliquez votre sérum,",
+   "from": 522,
+   "times": [
+    2,
+    15,
+    23
+   ],
+   "to": 567
+  },
+  {
+   "text": "hydratez,",
+   "from": 567,
+   "times": [
+    2
+   ],
+   "to": 599
+  },
+  {
+   "text": "visage et corps,",
+   "from": 599,
+   "times": [
+    2,
+    22,
+    27
+   ],
+   "to": 642
+  },
+  {
+   "text": "pour une peau qui rayonne.",
+   "from": 642,
+   "times": [
+    2,
+    8,
+    13,
+    21,
+    29
+   ],
+   "to": 696
+  },
+  {
+   "text": "Toute la gamme vous attend au stand.",
+   "from": 696,
+   "times": [
+    2,
+    9,
+    13,
+    22,
+    26,
+    35,
+    37
+   ],
+   "to": 754
+  },
+  {
+   "text": "Vous repartez avec vos soins,",
+   "from": 754,
+   "times": [
+    2,
+    7,
+    19,
+    27,
+    32
+   ],
+   "to": 801
+  },
+  {
+   "text": "et nos conseils.",
+   "from": 801,
+   "times": [
+    2,
+    7,
+    12
+   ],
+   "to": 839
+  },
+  {
+   "text": "Venez découvrir Essebe.",
+   "from": 839,
+   "times": [
+    2,
+    10,
+    26
+   ],
+   "to": 879
+  }
+ ]
+}

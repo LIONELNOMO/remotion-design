@@ -1,0 +1,100 @@
+{
+ "texte": "[softly] Ils ne partent pas. J’ai l’impression qu’ils attendent… que je retrouve la mélodie, et que je la consigne.",
+ "mots": [
+  {
+   "mot": "[softly]",
+   "debut": 0,
+   "fin": 0.064
+  },
+  {
+   "mot": "Ils",
+   "debut": 0.08,
+   "fin": 0.16
+  },
+  {
+   "mot": "ne",
+   "debut": 0.24,
+   "fin": 0.32
+  },
+  {
+   "mot": "partent",
+   "debut": 0.4,
+   "fin": 0.72
+  },
+  {
+   "mot": "pas.",
+   "debut": 0.8,
+   "fin": 1.52
+  },
+  {
+   "mot": "J’ai",
+   "debut": 1.56,
+   "fin": 1.68
+  },
+  {
+   "mot": "l’impression",
+   "debut": 1.72,
+   "fin": 2.16
+  },
+  {
+   "mot": "qu’ils",
+   "debut": 2.2,
+   "fin": 2.4
+  },
+  {
+   "mot": "attendent…",
+   "debut": 2.52,
+   "fin": 3.52
+  },
+  {
+   "mot": "que",
+   "debut": 3.56,
+   "fin": 3.6
+  },
+  {
+   "mot": "je",
+   "debut": 3.68,
+   "fin": 3.76
+  },
+  {
+   "mot": "retrouve",
+   "debut": 3.84,
+   "fin": 4.08
+  },
+  {
+   "mot": "la",
+   "debut": 4.16,
+   "fin": 4.2
+  },
+  {
+   "mot": "mélodie,",
+   "debut": 4.24,
+   "fin": 5.04
+  },
+  {
+   "mot": "et",
+   "debut": 5.12,
+   "fin": 5.2
+  },
+  {
+   "mot": "que",
+   "debut": 5.24,
+   "fin": 5.28
+  },
+  {
+   "mot": "je",
+   "debut": 5.32,
+   "fin": 5.36
+  },
+  {
+   "mot": "la",
+   "debut": 5.44,
+   "fin": 5.52
+  },
+  {
+   "mot": "consigne.",
+   "debut": 5.64,
+   "fin": 6.24
+  }
+ ]
+}

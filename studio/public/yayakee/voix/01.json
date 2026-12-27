@@ -1,0 +1,90 @@
+{
+ "texte": "[softly] Yayaké… Un appel. Un hymne. Un cri… Est-ce celui des ancêtres ? Celui du Saint-Esprit ?",
+ "mots": [
+  {
+   "mot": "[softly]",
+   "debut": 0,
+   "fin": 0.133
+  },
+  {
+   "mot": "Yayaké…",
+   "debut": 0.16,
+   "fin": 1.12
+  },
+  {
+   "mot": "Un",
+   "debut": 1.44,
+   "fin": 1.52
+  },
+  {
+   "mot": "appel.",
+   "debut": 1.6,
+   "fin": 2.4
+  },
+  {
+   "mot": "Un",
+   "debut": 2.72,
+   "fin": 2.8
+  },
+  {
+   "mot": "hymne.",
+   "debut": 2.88,
+   "fin": 3.56
+  },
+  {
+   "mot": "Un",
+   "debut": 3.84,
+   "fin": 3.92
+  },
+  {
+   "mot": "cri…",
+   "debut": 4,
+   "fin": 4.4
+  },
+  {
+   "mot": "Est-ce",
+   "debut": 5.12,
+   "fin": 5.36
+  },
+  {
+   "mot": "celui",
+   "debut": 5.44,
+   "fin": 5.6
+  },
+  {
+   "mot": "des",
+   "debut": 5.68,
+   "fin": 5.76
+  },
+  {
+   "mot": "ancêtres",
+   "debut": 5.84,
+   "fin": 6.32
+  },
+  {
+   "mot": "?",
+   "debut": 6.8,
+   "fin": 6.84
+  },
+  {
+   "mot": "Celui",
+   "debut": 6.88,
+   "fin": 7.12
+  },
+  {
+   "mot": "du",
+   "debut": 7.16,
+   "fin": 7.2
+  },
+  {
+   "mot": "Saint-Esprit",
+   "debut": 7.28,
+   "fin": 7.84
+  },
+  {
+   "mot": "?",
+   "debut": 8.48,
+   "fin": 8.56
+  }
+ ]
+}
